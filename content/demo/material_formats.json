@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "aula",
+  "name": "Aula",
+  "name_en": "Lesson",
+  "sort_order": 10,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ },
+ {
+  "slug": "planilha",
+  "name": "Planilha",
+  "name_en": "Spreadsheet",
+  "sort_order": 20,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ },
+ {
+  "slug": "ebook",
+  "name": "E-book",
+  "name_en": "E-book",
+  "sort_order": 30,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ },
+ {
+  "slug": "prompt",
+  "name": "Prompt",
+  "name_en": "Prompt",
+  "sort_order": 40,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ },
+ {
+  "slug": "checklist",
+  "name": "Checklist",
+  "name_en": "Checklist",
+  "sort_order": 50,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ },
+ {
+  "slug": "guia",
+  "name": "Guia",
+  "name_en": "Guide",
+  "sort_order": 60,
+  "created_at": "2026-10-16T17:03:31.434223+00:00"
+ }
+]

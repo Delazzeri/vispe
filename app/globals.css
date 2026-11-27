@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f2f2f2;
+  --color-surface: #ffffff;
+  --color-glass: rgba(255, 255, 255, 0.6);
+  --color-border: rgba(38, 38, 38, 0.12);
+  --color-fg: #262626;
+  --color-fg-muted: #595959;
+  --color-brand: #d6b256;
+  --color-brand-fg: #262626;
+  --color-brand-dark: #9e6b15;
+  --color-accent: #fad643;
+  --color-accent-soft: #eed881;
+  --color-ink: #000000;
+  --color-paper: #ffffff;
+
+  /* Fin 24/7 (produto da Vispe): cores medidas no portal do produto. */
+  --color-whatsapp: #25d366; /* verde oficial do WhatsApp: só no botão flutuante */
+  --color-fin: #22c58e; /* verde principal: botões e destaques */
+  --color-fin-light: #33d39b; /* início do gradiente do logo */
+  --color-fin-fg: #0c1310; /* texto sobre o verde (contraste ~9:1) */
+
+  /* Admin: ações destrutivas (excluir). Não usar no site. ~6,5:1 sobre branco. */
+  --color-danger: #b42318;
+
+  /* Microtexto dos widgets do mockup (parede do Fin 24/7). */
+  --text-2xs: 0.625rem;
+  --text-2xs--line-height: 0.75rem;
+
+  --font-sans:
+    var(--font-inter-display), var(--font-inter), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/*
+ * Alto contraste automático: segue a preferência do sistema do visitante
+ * (sem botão no site). Os utilitários leem var(--color-*), então basta
+ * sobrescrever os tokens.
+ */
+@media (prefers-contrast: more) {
+  :root {
+    --color-fg-muted: #262626; /* texto secundário = principal (~13:1) */
+    --color-border: rgba(38, 38, 38, 0.45);
+    --color-glass: #ffffff; /* vidro vira superfície sólida */
+    --color-brand-dark: #7a520f; /* dourado de texto/foco ~6:1 sobre o fundo */
+  }
+}
+
+/*
+ * Modo de alto contraste do Windows: o ring do Tailwind é box-shadow, que o
+ * sistema remove — junto com outline-none o foco sumiria.
+ */
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px;
+  }
+}
+
+/* Compensa o header fixo ao navegar por âncoras. */
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/*
+ * Corpo dos artigos do blog (Markdown renderizado em components/blog/article-view.tsx).
+ * Mesma tipografia da versão anterior, que montava cada bloco em JSX.
+ */
+@layer components {
+  .article-body > * + * {
+    @apply mt-4;
+  }
+  .article-body p,
+  .article-body li {
+    @apply max-w-[65ch] text-base leading-relaxed text-fg;
+  }
+  .article-body h2 {
+    @apply mt-10 text-2xl font-bold tracking-tight text-ink;
+  }
+  .article-body h3 {
+    @apply mt-6 text-xl font-bold tracking-tight text-ink;
+  }
+  .article-body strong {
+    @apply font-semibold text-ink;
+  }
+  .article-body a {
+    @apply rounded-sm font-medium text-ink underline decoration-brand-dark/50 underline-offset-4 transition-colors hover:text-brand-dark hover:decoration-brand-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark;
+  }
+  .article-body blockquote {
+    @apply max-w-[65ch] border-l-4 border-brand pl-5;
+  }
+  .article-body blockquote p {
+    @apply text-lg font-semibold text-ink;
+  }
+  .article-body ul,
+  .article-body ol {
+    @apply max-w-[65ch] space-y-2 pl-5 marker:text-brand-dark;
+  }
+  .article-body ul {
+    @apply list-disc;
+  }
+  .article-body ol {
+    @apply list-decimal marker:font-semibold;
+  }
+  .article-body img {
+    @apply rounded-3xl;
+  }
+
+  /* Texto longo da Coluna do CEO (.ceo-body) e dos estudos de caso (.case-body): o blog não usa estas regras. */
+  .ceo-body > p:first-child,
+  .case-body > p:first-child {
+    @apply max-w-none text-2xl leading-snug font-semibold tracking-tight text-ink md:text-3xl;
+  }
+  .ceo-body p,
+  .ceo-body li,
+  .case-body p,
+  .case-body li {
+    @apply max-w-none text-lg leading-relaxed;
+  }
+  .ceo-body p:has(> strong:first-child) {
+    @apply mt-3 max-w-none rounded-3xl bg-fg/10 px-6 py-5 transition-colors duration-300;
+  }
+  .ceo-body p:has(> strong:first-child):hover {
+    @apply bg-ink text-paper;
+  }
+  .ceo-body p:has(> strong:first-child):hover strong {
+    @apply text-paper;
+  }
+  .ceo-body blockquote,
+  .case-body blockquote {
+    @apply max-w-none rounded-3xl bg-fg/10 py-6 pr-8 pl-8;
+  }
+}
+
+/*
+ * Fileira de widgets das soluções (components/sections/category-blocks.tsx):
+ * no celular, os widgets largos crescem até completar a linha, para todas as
+ * linhas terminarem na mesma borda. O widget pode ser o próprio item do flex
+ * (dentro de um wrapper display:contents) ou estar dentro de um controle
+ * interativo (scrub, ciclo, checklist), que então cresce no lugar dele.
+ * Fora de @layer de propósito: precisa vencer a largura fixa (w-58) das utilities.
+ */
+@media (width < 48rem) {
+  .widget-row [data-size="m"] {
+    flex-grow: 1;
+  }
+  .widget-row > :not(.contents):has(> [data-size="m"]) {
+    flex-grow: 1;
+  }
+  .widget-row > :not(.contents):has(> [data-size="m"]) > [data-size="m"] {
+    width: 100%;
+  }
+}
+
+/*
+ * Card inteiro clicável (cards de Soluções da home): o link do título cobre o card
+ * com um ::after absoluto; os controles dos widgets interativos (arrastar, ciclo,
+ * barras, checklist) sobem acima dele para continuarem clicáveis.
+ */
+.card-link :is(button, [role="slider"], label:has(input)) {
+  position: relative;
+  z-index: 1;
+}
+
+/*
+ * Grade dos widgets da página de serviço (ServiceWidgets com `grid`), do md para cima:
+ * 6 colunas, pequeno ocupa 1, médio 3 e grande 6, todos esticados na célula, para as
+ * bordas baterem na horizontal e na vertical. O item da grade é o próprio widget
+ * (dentro de um wrapper display:contents) ou o controle interativo que o envolve.
+ * Fora de @layer de propósito: precisa vencer as larguras fixas (w-18/w-58/w-110).
+ */
+@media (width >= 48rem) {
+  .widget-grid [data-size] {
+    width: 100%;
+  }
+  .widget-grid > [data-size="m"],
+  .widget-grid > .contents > [data-size="m"],
+  .widget-grid > :not(.contents):has([data-size="m"]),
+  .widget-grid > .contents > :has([data-size="m"]) {
+    grid-column: span 3;
+  }
+  .widget-grid > [data-size="l"],
+  .widget-grid > .contents > [data-size="l"],
+  .widget-grid > :not(.contents):has([data-size="l"]),
+  .widget-grid > .contents > :has([data-size="l"]) {
+    grid-column: span 6;
+  }
+}

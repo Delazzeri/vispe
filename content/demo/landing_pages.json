@@ -1,0 +1,329 @@
+[
+ {
+  "id": "edfde7c7-2a42-4106-98a1-26f3f8e03f33",
+  "slug": "aceleracao",
+  "template": "diagnostico",
+  "name": "Aceleração Comercial",
+  "sections": [
+   {
+    "id": "hero",
+    "data": {
+     "cta": {
+      "href": "",
+      "label": "Quero acelerar as vendas!"
+     },
+     "date": "23 de abril, 10h",
+     "image": {
+      "alt": "Print-tela-programa",
+      "src": "/media/demo/lp-images/diagnostico-financeiro/8106382c.webp"
+     },
+     "title": "ACELERAÇÃO COMERCIAL",
+     "bullets": [
+      "100% gratuito",
+      "Conversa com especialista",
+      "Evento online"
+     ],
+     "eyebrow": "Workshop 100% gratuito",
+     "variant": "form",
+     "subtitle": "Saiba como os grandes players estruturam times de vendas imbatíveis!"
+    },
+    "type": "hero"
+   },
+   {
+    "id": "beneficios",
+    "data": {
+     "cta": {
+      "href": "",
+      "label": "Não posso perder essa chance!"
+     },
+     "items": [
+      {
+       "text": "Avaliação completa dos processos atuais, funil de vendas e performance da equipe.",
+       "title": "Diagnóstico Comercial"
+      },
+      {
+       "text": "Estruturação da metodologia de vendas, definição de KPIs e dashboards para decisões baseadas em dados.",
+       "title": "Preparação e Playbook"
+      },
+      {
+       "text": "Tecnologia e processos para garantir que a operação rode com máxima produtividade.",
+       "title": "Implementação de Sales Ops"
+      },
+      {
+       "text": "Reuniões mensais para ajuste de rota e foco em resultados de alta performance.",
+       "title": "Acompanhamento Estratégico"
+      }
+     ],
+     "title": "O que você receberá no workshop",
+     "subtitle": "Uma leitura objetiva da saúde comercial da sua empresa, com prioridades definidas e metas agressivas!"
+    },
+    "type": "benefits"
+   },
+   {
+    "id": "formulario",
+    "data": {
+     "title": "Agende seu diagnóstico",
+     "fields": [
+      {
+       "id": "nome",
+       "kind": "name",
+       "label": "Nome",
+       "options": [],
+       "required": true
+      },
+      {
+       "id": "email",
+       "kind": "email",
+       "label": "E-mail",
+       "options": [],
+       "required": true
+      },
+      {
+       "id": "whatsapp",
+       "kind": "phone",
+       "label": "WhatsApp",
+       "options": [],
+       "required": true
+      },
+      {
+       "id": "empresa",
+       "kind": "company",
+       "label": "Empresa",
+       "options": [],
+       "required": true
+      },
+      {
+       "id": "faturamento",
+       "kind": "revenue",
+       "label": "Faturamento mensal",
+       "options": [
+        "Menos de R$100 mil",
+        "Entre R$101 e R$300 mil",
+        "Entre R$301 e R$1 mi",
+        "Mais de R$1 mi"
+       ],
+       "required": true
+      }
+     ],
+     "consent": "",
+     "subtitle": "Preencha seus dados e um especialista da Vispe Capital entra em contato.",
+     "redirectTo": "",
+     "afterSubmit": "message",
+     "submitLabel": "Quero acelerar!",
+     "successMessage": "Parabéns por fazer parte desse movimento de aceleração, pois nada pode nos parar! Você será redirecionado para um grupo do WhatsApp com mais detalhes do evento."
+    },
+    "type": "form"
+   },
+   {
+    "id": "speakers",
+    "data": {
+     "cta": {
+      "href": "",
+      "label": ""
+     },
+     "items": [
+      {
+       "bio": "Com mais de 10 anos de experiência em vendas, Joseph Andrade hoje está à frente do time comercial da Vispe Capital.",
+       "name": "Joseph Andrade",
+       "role": "Head Partner Comercial",
+       "photo": {
+        "alt": "Foto Joseph Andrade",
+        "src": "/media/demo/lp-images/diagnostico-financeiro/20a85a1d.webp"
+       }
+      }
+     ],
+     "title": "Conheça o palestrante deste evento!"
+    },
+    "type": "speakers"
+   },
+   {
+    "id": "perguntas",
+    "data": {
+     "items": [
+      {
+       "answer": "Nenhum, o evento é 100% gratuito!",
+       "question": "Qual será o custo?"
+      },
+      {
+       "answer": "Cerca de 2 horas.",
+       "question": "Quanto tempo leva?"
+      },
+      {
+       "answer": "Deve! Pois quanto mais empresários, melhor para esse movimento de aceleração.",
+       "question": "Posso enviar o link para meus amigos?"
+      }
+     ],
+     "title": "Perguntas frequentes"
+    },
+    "type": "faq"
+   }
+  ],
+  "meta_title": "Aceleração Comercial",
+  "meta_description": "Workshop 100% gratuito e online para quem quer acelerar o comercial ainda em 2026!",
+  "og_image_url": "/media/demo/lp-images/aceleracao/6342b45a.webp",
+  "noindex": false,
+  "en": {
+   "source": {
+    "hero::date": "23 de abril, 10h",
+    "hero::title": "ACELERAÇÃO COMERCIAL",
+    "hero::eyebrow": "Workshop 100% gratuito",
+    "hero::subtitle": "Saiba como os grandes players estruturam times de vendas imbatíveis!",
+    "hero::bullets.0": "100% gratuito",
+    "hero::bullets.1": "Conversa com especialista",
+    "hero::bullets.2": "Evento online",
+    "hero::cta.label": "Quero acelerar as vendas!",
+    "hero::image.alt": "Print-tela-programa",
+    "page::metaTitle": "Aceleração Comercial",
+    "speakers::title": "Conheça o palestrante deste evento!",
+    "perguntas::title": "Perguntas frequentes",
+    "beneficios::title": "O que você receberá no workshop",
+    "formulario::title": "Agende seu diagnóstico",
+    "beneficios::subtitle": "Uma leitura objetiva da saúde comercial da sua empresa, com prioridades definidas e metas agressivas!",
+    "formulario::subtitle": "Preencha seus dados e um especialista da Vispe Capital entra em contato.",
+    "beneficios::cta.label": "Não posso perder essa chance!",
+    "page::metaDescription": "Workshop 100% gratuito e online para quem quer acelerar o comercial ainda em 2026!",
+    "page::whatsappMessage": "Olá, gostaria de mais informações sobre o diagnóstico financeiro.",
+    "speakers::items.0.bio": "Com mais de 10 anos de experiência em vendas, Joseph Andrade hoje está à frente do time comercial da Vispe Capital.",
+    "speakers::items.0.name": "Joseph Andrade",
+    "speakers::items.0.role": "Head Partner Comercial",
+    "formulario::submitLabel": "Quero acelerar!",
+    "beneficios::items.0.text": "Avaliação completa dos processos atuais, funil de vendas e performance da equipe.",
+    "beneficios::items.1.text": "Estruturação da metodologia de vendas, definição de KPIs e dashboards para decisões baseadas em dados.",
+    "beneficios::items.2.text": "Tecnologia e processos para garantir que a operação rode com máxima produtividade.",
+    "beneficios::items.3.text": "Reuniões mensais para ajuste de rota e foco em resultados de alta performance.",
+    "beneficios::items.0.title": "Diagnóstico Comercial",
+    "beneficios::items.1.title": "Preparação e Playbook",
+    "beneficios::items.2.title": "Implementação de Sales Ops",
+    "beneficios::items.3.title": "Acompanhamento Estratégico",
+    "perguntas::items.0.answer": "Nenhum, o evento é 100% gratuito!",
+    "perguntas::items.1.answer": "Cerca de 2 horas.",
+    "perguntas::items.2.answer": "Deve! Pois quanto mais empresários, melhor para esse movimento de aceleração.",
+    "formulario::fields.0.label": "Nome",
+    "formulario::fields.1.label": "E-mail",
+    "formulario::fields.2.label": "WhatsApp",
+    "formulario::fields.3.label": "Empresa",
+    "formulario::fields.4.label": "Faturamento mensal",
+    "formulario::successMessage": "Parabéns por fazer parte desse movimento de aceleração, pois nada pode nos parar! Você será redirecionado para um grupo do WhatsApp com mais detalhes do evento.",
+    "perguntas::items.0.question": "Qual será o custo?",
+    "perguntas::items.1.question": "Quanto tempo leva?",
+    "perguntas::items.2.question": "Posso enviar o link para meus amigos?",
+    "speakers::items.0.photo.alt": "Foto Joseph Andrade",
+    "formulario::fields.4.options.0": "Menos de R$100 mil",
+    "formulario::fields.4.options.1": "Entre R$101 e R$300 mil",
+    "formulario::fields.4.options.2": "Entre R$301 e R$1 mi",
+    "formulario::fields.4.options.3": "Mais de R$1 mi"
+   },
+   "sections": {
+    "hero": {
+     "cta": {
+      "label": "I want to accelerate sales!"
+     },
+     "date": "April 23rd, 10 AM",
+     "image": {
+      "alt": "Screen-print-program"
+     },
+     "title": "SALES ACCELERATION",
+     "bullets": [
+      "100% free",
+      "Talk to a specialist",
+      "Online event"
+     ],
+     "eyebrow": "100% free workshop",
+     "subtitle": "Learn how top players structure unbeatable sales teams!"
+    },
+    "speakers": {
+     "items": [
+      {
+       "bio": "With over 10 years of sales experience, Joseph Andrade now leads the sales team at Vispe Capital.",
+       "name": "Joseph Andrade",
+       "role": "Head Partner Commercial",
+       "photo": {
+        "alt": "Photo Joseph Andrade"
+       }
+      }
+     ],
+     "title": "Meet the speaker for this event!"
+    },
+    "perguntas": {
+     "items": [
+      {
+       "answer": "None, the event is 100% free!",
+       "question": "What will it cost?"
+      },
+      {
+       "answer": "About 2 hours.",
+       "question": "How long does it take?"
+      },
+      {
+       "answer": "You should! Because the more business owners, the better for this acceleration movement.",
+       "question": "Can I send the link to my friends?"
+      }
+     ],
+     "title": "Frequently asked questions"
+    },
+    "beneficios": {
+     "cta": {
+      "label": "I cannot miss this chance!"
+     },
+     "items": [
+      {
+       "text": "Complete evaluation of current processes, sales funnel, and team performance.",
+       "title": "Sales Diagnostic"
+      },
+      {
+       "text": "Structuring of the sales methodology, definition of KPIs, and dashboards for data-driven decisions.",
+       "title": "Preparation and Playbook"
+      },
+      {
+       "text": "Technology and processes to ensure the operation runs at maximum productivity.",
+       "title": "Sales Ops Implementation"
+      },
+      {
+       "text": "Monthly meetings for course correction and a focus on high-performance results.",
+       "title": "Strategic Follow-up"
+      }
+     ],
+     "title": "What you will receive in the workshop",
+     "subtitle": "An objective assessment of your company's commercial health, with defined priorities and aggressive goals!"
+    },
+    "formulario": {
+     "title": "Schedule your diagnostic",
+     "fields": [
+      {
+       "label": "Name"
+      },
+      {
+       "label": "E-mail"
+      },
+      {
+       "label": "WhatsApp"
+      },
+      {
+       "label": "Company"
+      },
+      {
+       "label": "Monthly revenue",
+       "options": [
+        "Less than R$ 100k",
+        "Between R$ 101k and R$ 300k",
+        "Between R$ 301k and R$ 1M",
+        "More than R$ 1M"
+       ]
+      }
+     ],
+     "subtitle": "Fill out your details and a Vispe Capital specialist will get in touch.",
+     "submitLabel": "I want to accelerate!",
+     "successMessage": "Congratulations on being part of this acceleration movement, because nothing can stop us! You will be redirected to a WhatsApp group with more details about the event."
+    }
+   },
+   "metaTitle": "Sales Acceleration",
+   "metaDescription": "A 100% free and online workshop for those who want to accelerate their sales by 2026!",
+   "whatsappMessage": "Hello, I'd like more information about the financial diagnosis."
+  },
+  "status": "published",
+  "published_at": "2026-10-23T18:31:40.364+00:00",
+  "created_at": "2026-10-23T17:14:01.611738+00:00",
+  "updated_at": "2026-10-26T19:50:00.688669+00:00",
+  "whatsapp_message": "Olá, gostaria de mais informações sobre o Workshop de Aceleração Comercial."
+ }
+]

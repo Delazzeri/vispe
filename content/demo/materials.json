@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "56fc891b-69fe-44fa-ba5f-7164cb9729a3",
+  "slug": "arquitetura-do-lucro-real",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "A Arquitetura do Lucro Real",
+  "tagline": "O mapa completo para uma gestão por margem que funciona.",
+  "headline": "O mapa completo para uma gestão por margem que funciona",
+  "description_md": "Saber que o DRE contábil não serve para decidir não é o problema. O problema é saber onde o caixa está sangrando primeiro, como separar custos de despesas e como transformar sua DRE num motor de Equity. A Arquitetura do Lucro Real resolve isso.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Cascata Gerencial de 20 passos**\r\n- **Diagnóstico de DRE Contábil vs. Gerencial**\r\n- **Separação de Custos, Vendas e G&A**\r\n- **Cálculo real de EBITDA e Valuation**\r\n- **Reconciliação com o Fluxo de Caixa Final**\r\n- **Protocolo de leitura em 5 minutos**\r\n\r\n## Desenhado para uso contínuo, não como leitura única\r\n\r\nCada capítulo traz uma visão clara de diagnóstico para acompanhar o progresso e uma estrutura passo a passo com checklists para aplicar à sua rotina. As prioridades financeiras não são feitas em linha reta — você pode ajustar seu DRE gerencial conforme o momento e o porte do seu negócio.\r\n\r\nA distinção entre margem econômica e saldo de tesouraria é o aspecto mais importante: algumas métricas avaliam a eficiência das vendas, enquanto outras exigem revisão de caixa para manter a empresa saudável e capitalizada.\r\n\r\n- **Margem Bruta (CPV/CMV)**: Frequência: Mensal · Prioridade: Alta\r\n- **Linha de Contribuição & CAC**: Frequência: Trimestral / Mensal · Prioridade: Alta\r\n- **Margem EBITDA Operacional**: Frequência: Mensal · Prioridade: Alta\r\n- **Resultado Financeiro & Taxas**: Frequência: Mensal · Prioridade: Média\r\n- **Variável de Caixa Final (CAPEX)**: Frequência: Semanal / Mensal · Prioridade: Crítica",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/arquitetura-do-lucro-real-4705ec80.webp",
+  "cover_image_alt": "Capa: A Arquitetura do Lucro Real",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "A Arquitetura do Lucro Real: DRE Gerencial",
+  "meta_description": "Baixe grátis o e-book sobre DRE gerencial: cascata de 20 passos, separação de custos e despesas, EBITDA real e um protocolo de leitura em 5 minutos.",
+  "faq": [
+   {
+    "answer": "O material foi desenvolvido especificamente para fundadores, diretores e gestores financeiros de PMEs (Pequenas e Médias Empresas) de qualquer segmento — indústrias, comércio, e-commerce, tecnologia (SaaS) ou empresas de serviços. Se a sua operação possui faturamento ativo e você busca clareza sobre suas margens e controle do caixa, este guia é para você.",
+    "question": "Este e-book é indicado para qual porte ou segmento de empresa?"
+   },
+   {
+    "answer": "O DRE Contábil Tradicional cumpre uma obrigação técnica perante a Receita Federal (foco fiscal e tributário). Ele agrupa custos e despesas em blocos genéricos e opera por regime de competência pura, ocultando a geração real de caixa, o custo de aquisição de clientes (CAC) e o EBITDA da operação. O DRE Gerencial reorganiza esses dados para revelar onde a empresa ganha ou perde margem na prática.",
+    "question": "Por que o DRE que recebo do meu contador não serve para a gestão do dia a dia?"
+   },
+   {
+    "answer": "Sim, 100% gratuito. A Vispe Capital disponibiliza este manual prático em PDF como parte do nosso compromisso de democratizar a controladoria de alta performance e a cultura de Equity para PMEs no Brasil. Você não precisa cadastrar cartão de crédito para acessar.",
+    "question": "O e-book é realmente gratuito? Terei que pagar algo depois?"
+   },
+   {
+    "answer": "Não. O DRE Gerencial é uma estrutura metodológica de análise, e não um software específico. O e-book ensina a lógica de parametrização e o plano de contas gerencial que você pode aplicar no seu ERP atual, em planilhas ou em ferramentas de Business Intelligence (BI).",
+    "question": "Preciso trocar de software de gestão (ERP) para aplicar a DRE Gerencial?"
+   },
+   {
+    "answer": "É um método de escaneamento executivo desenvolvido pela Vispe para que o CEO/CFO consiga diagnosticar a saúde financeira do negócio no início do mês sem perder horas analisando planilhas. Ele foca em 5 indicadores-chave de margem percentual que revelam instantaneamente qualquer vazamento de caixa.",
+    "question": "O que é o “Protocolo de 5 Minutos” abordado no livro?"
+   },
+   {
+    "answer": "O acesso é imediato. Assim que você preencher o formulário, enviaremos o link de download direto para o seu e-mail cadastrado em formato PDF otimizado para leitura em computador, tablet ou e-reader.",
+    "question": "Como receberei o e-book após preencher o formulário?"
+   },
+   {
+    "answer": "Além de materiais educativos, a Vispe Capital atua na reestruturação de controladoria, parametrização financeira e gestão estratégica de margem (CFO as a Service) para empresas que buscam gerar previsibilidade de caixa e multiplicar seu valor de mercado (Valuation/Equity). Você pode agendar uma sessão de diagnóstico direto com nossos especialistas após o download do e-book.",
+    "question": "Como a Vispe Capital pode ajudar minha empresa além do e-book?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 11,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It was written specifically for founders, directors and finance managers of small and mid-sized companies in any industry: manufacturing, retail, e-commerce, technology (SaaS) or services. If your business has active revenue and you want clarity on your margins and cash control, this guide is for you.",
+     "question": "What size or type of company is this e-book for?"
+    },
+    {
+     "answer": "The traditional accounting income statement fulfills a technical obligation to the tax authorities (a fiscal and tax focus). It groups costs and expenses into generic blocks and works on a pure accrual basis, hiding real cash generation, customer acquisition cost (CAC) and operating EBITDA. The management income statement reorganizes this data to show where the company actually gains or loses margin.",
+     "question": "Why isn't the income statement from my accountant useful for day-to-day management?"
+    },
+    {
+     "answer": "No. The management income statement is an analytical methodology, not specific software. The e-book teaches the setup logic and the management chart of accounts you can apply in your current ERP, in spreadsheets or in business intelligence (BI) tools.",
+     "question": "Do I need to change my ERP to apply the management income statement?"
+    },
+    {
+     "answer": "It is an executive scanning method developed by Vispe so the CEO or CFO can diagnose the business's financial health at the start of the month without spending hours on spreadsheets. It focuses on 5 key margin percentages that instantly reveal any cash leak.",
+     "question": "What is the 5-Minute Protocol covered in the book?"
+    },
+    {
+     "answer": "Beyond educational materials, Vispe Capital works on controlling restructuring, financial setup and strategic margin management (CFO as a Service) for companies seeking predictable cash flow and a higher market value. You can book a diagnostic session with our specialists after downloading the e-book.",
+     "question": "How can Vispe Capital help my company beyond the e-book?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "The Architecture of Real Profit",
+   "tagline": "The complete map for margin-based management that works.",
+   "coverAlt": "Cover: The Architecture of Real Profit",
+   "coverUrl": "/media/demo/material-images/covers/arquitetura-do-lucro-real-98f2d760.webp",
+   "headline": "The complete map for margin-based management that works",
+   "metaTitle": "The Architecture of Real Profit: Free E-book",
+   "descriptionMd": "Knowing that the accounting income statement isn't useful for decisions is not the problem. The problem is knowing where cash is bleeding first, how to separate costs from expenses and how to turn your income statement into an equity engine. The Architecture of Real Profit solves that.\n\n## What's inside\n\n- **A 20-step management cascade**\n- **Accounting vs. management income statement diagnosis**\n- **Separating costs, selling expenses and G&A**\n- **Real EBITDA and valuation calculation**\n- **Reconciliation with final cash flow**\n- **A 5-minute reading protocol**\n\n## Designed for ongoing use, not a one-time read\n\nEach chapter gives a clear diagnostic view to track progress and a step-by-step structure with checklists to apply to your routine. Financial priorities don't move in a straight line: you can adjust your management income statement to your business's stage and size.\n\nThe distinction between economic margin and treasury balance is the most important aspect: some metrics assess sales efficiency, while others require a cash review to keep the company healthy and capitalized.\n\n- **Gross margin (COGS)**: Frequency: Monthly · Priority: High\n- **Contribution line & CAC**: Frequency: Quarterly / Monthly · Priority: High\n- **Operating EBITDA margin**: Frequency: Monthly · Priority: High\n- **Financial result & fees**: Frequency: Monthly · Priority: Medium\n- **Final cash variable (CAPEX)**: Frequency: Weekly / Monthly · Priority: Critical",
+   "metaDescription": "Free e-book on the management income statement: a 20-step cascade, separating costs from expenses, real EBITDA and a 5-minute reading protocol."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "b665b9bf-bc63-4b13-aa9a-db2017d5fb58",
+  "slug": "modelo-plano-de-contas",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Modelo de Plano de Contas",
+  "tagline": "Plano de contas pronto, em níveis e com códigos, para classificar cada entrada e saída e ter uma DRE confiável.",
+  "headline": "Modelo de plano de contas pronto para organizar receitas, custos e despesas da sua empresa",
+  "description_md": "Sem um **plano de contas** bem estruturado, cada lançamento vira uma decisão improvisada e a DRE deixa de ser comparável de um mês para o outro. Este modelo traz a estrutura completa de categorias, organizada em níveis e com códigos, para você classificar todas as entradas e saídas do caixa sempre do mesmo jeito.\r\n\r\nO modelo foi montado a partir da operação de um provedor de internet, com contas como link, POPs e instalação. A lógica de grupos, porém, vale para qualquer empresa: basta excluir o que não se aplica e incluir as suas subcontas.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Hierarquia em três níveis:** macro (entradas e saídas), sintético (grupos como custos, despesas com vendas e despesas administrativas) e analítico, o nível do lançamento, como salários, impostos e internet.\r\n- **Entradas organizadas:** receitas operacionais recorrentes e pontuais, receitas não operacionais e entradas de caixa, como aporte e empréstimo de sócio.\r\n- **Saídas completas:** deduções da receita (ISS, PIS, COFINS, ICMS, DAS e os novos IBS e CBS), custos, despesas com vendas, despesas gerais e administrativas, despesas financeiras e impostos sobre o lucro.\r\n- **Mão de obra detalhada por equipe:** salário, encargos, benefícios e rescisões separados para cada área.\r\n- **Investimentos e dívidas fora do resultado:** contas próprias para CAPEX, empréstimos, financiamentos, impostos parcelados e distribuição de dividendos.\r\n- **Guia de uso:** como ajustar o plano, cadastrar no ERP e classificar cada lançamento.\r\n\r\n## Para quem é\r\n\r\n- Empresários e gestores que querem uma DRE gerencial confiável.\r\n- Equipes financeiras que vão implantar ou trocar de ERP.\r\n- Provedores de internet e empresas de serviços recorrentes, que aproveitam o modelo quase sem adaptação.\r\n\r\n## Como usar\r\n\r\n1. Percorra as contas, exclua as que não fazem sentido para o seu negócio e acrescente subcontas onde precisar.\r\n2. Cadastre no seu ERP ou na planilha de fluxo de caixa os mesmos códigos e nomes do modelo.\r\n3. Ao registrar cada entrada ou saída, vincule sempre à conta analítica correspondente.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/modelo-plano-de-contas-e18fd3ac.webp",
+  "cover_image_alt": "Capa da planilha Modelo de Plano de Contas",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Modelo de Plano de Contas em Planilha Grátis",
+  "meta_description": "Baixe grátis o modelo de plano de contas da Vispe: estrutura em níveis, com códigos, para classificar receitas, custos e despesas e montar uma DRE confiável.",
+  "faq": [
+   {
+    "answer": "É a lista organizada de categorias usada para classificar todas as entradas e saídas da empresa. Sem ele, lançamentos parecidos caem em contas diferentes a cada mês e a DRE perde a comparabilidade. O modelo traz essa estrutura pronta, em níveis e com códigos.",
+    "question": "O que é um plano de contas e por que minha empresa precisa de um?"
+   },
+   {
+    "answer": "O nível macro separa entradas e saídas, o sintético agrupa categorias gerais, como custos e despesas administrativas, e o analítico é o mais detalhado, onde cada lançamento é registrado. Os níveis superiores consolidam os inferiores, o que deixa a DRE organizada automaticamente.",
+    "question": "Como funcionam os níveis do plano de contas?"
+   },
+   {
+    "answer": "A estrutura foi montada a partir de um provedor de internet, por isso tem contas como link, POPs e instalação. A lógica de grupos vale para qualquer negócio: você exclui o que não se aplica e inclui as suas próprias subcontas.",
+    "question": "O modelo serve para qualquer tipo de empresa?"
+   },
+   {
+    "answer": "Sim. A orientação é cadastrar no ERP os mesmos códigos e nomes da planilha. Assim, os lançamentos do dia a dia já caem nas categorias certas e os relatórios seguem a mesma estrutura.",
+    "question": "Consigo usar o plano no meu ERP?"
+   },
+   {
+    "answer": "Sim. Nas deduções da receita já existem contas para IBS e CBS, ao lado de ISS, PIS, COFINS, ICMS e DAS.",
+    "question": "O plano já considera a Reforma Tributária?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 14,
+  "published_at": "2026-10-16T17:57:01.403+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is the organized list of categories used to classify every inflow and outflow. Without it, similar entries land in different accounts each month and the income statement loses comparability. The template provides this structure ready-made, in levels and codes.",
+     "question": "What is a chart of accounts and why does my company need one?"
+    },
+    {
+     "answer": "The macro level separates inflows from outflows, the summary level groups general categories such as costs and administrative expenses, and the detail level is where each entry is posted. Higher levels roll up the lower ones, so the income statement stays organized automatically.",
+     "question": "How do the levels of the chart of accounts work?"
+    },
+    {
+     "answer": "It was built from an internet service provider, so it includes accounts such as bandwidth, points of presence and installation. The grouping logic works for any business: remove what doesn't apply and add your own sub-accounts.",
+     "question": "Does the template work for any kind of company?"
+    },
+    {
+     "answer": "Yes. The recommendation is to set up the same codes and names from the spreadsheet in your ERP, so day-to-day entries land in the right categories and reports follow the same structure.",
+     "question": "Can I use the chart of accounts in my ERP?"
+    },
+    {
+     "answer": "Yes. Revenue deductions already include accounts for IBS and CBS, alongside ISS, PIS, COFINS, ICMS and DAS.",
+     "question": "Does the template account for Brazil's tax reform?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the spreadsheet itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Chart of Accounts Template",
+   "tagline": "A ready-made chart of accounts, organized in levels and codes, to classify every inflow and outflow and get a reliable income statement.",
+   "coverAlt": "Cover of the Chart of Accounts Template spreadsheet",
+   "coverUrl": "/media/demo/material-images/covers/modelo-plano-de-contas-9323fc30.webp",
+   "headline": "A ready-made chart of accounts template to organize your company's revenue, costs and expenses",
+   "metaTitle": "Free Chart of Accounts Spreadsheet Template",
+   "descriptionMd": "Without a well-structured **chart of accounts**, every entry becomes an improvised decision and the income statement stops being comparable from one month to the next. This template gives you the complete set of categories, organized in levels and codes, so every cash inflow and outflow is classified the same way every time.\n\nThe template was built from the operation of an internet service provider, with accounts such as bandwidth, points of presence and installation. The grouping logic, however, works for any company: just remove what doesn't apply and add your own sub-accounts.\n\n## What's inside\n\n- **A three-level hierarchy:** macro (inflows and outflows), summary groups (such as costs, selling expenses and administrative expenses) and detail accounts, where each entry is posted, such as salaries, taxes and internet.\n- **Organized inflows:** recurring and one-off operating revenue, non-operating revenue and cash inflows such as partner contributions and loans.\n- **Complete outflows:** revenue deductions (Brazilian taxes ISS, PIS, COFINS, ICMS, DAS and the new IBS and CBS), costs, selling expenses, general and administrative expenses, financial expenses and income taxes.\n- **Labor detailed by team:** salary, payroll charges, benefits and severance split for each area.\n- **Investments and debt kept out of the result:** dedicated accounts for CAPEX, loans, financing, tax installment plans and dividend payouts.\n- **A how-to guide:** how to adjust the chart, set it up in your ERP and classify every entry.\n\n## Who it's for\n\n- Business owners and managers who want a reliable management income statement.\n- Finance teams implementing or switching ERP systems.\n- Internet service providers and recurring-service companies, which can use the template with almost no changes.\n\n## How to use it\n\n1. Go through the accounts, delete those that don't fit your business and add sub-accounts where needed.\n2. Set up the same codes and names in your ERP or cash flow spreadsheet.\n3. Whenever you record an inflow or outflow, always link it to the matching detail account.",
+   "metaDescription": "Download Vispe's free chart of accounts template: a coded, multi-level structure to classify revenue, costs and expenses and build a reliable income statement."
+  },
+  "created_at": "2026-10-16T17:57:01.403+00:00",
+  "updated_at": "2026-10-16T17:57:01.403+00:00"
+ },
+ {
+  "id": "60c77eb1-dfed-42d7-8bb0-f88ef10c8f8d",
+  "slug": "devo-tomar-divida",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Devo Tomar Dívida?",
+  "tagline": "Descubra com números se a dívida dá retorno, se cabe no caixa e quantas vendas são necessárias para pagá-la.",
+  "headline": "Planilha Devo Tomar Dívida?: saiba se um empréstimo dá retorno e cabe no caixa antes de assinar",
+  "description_md": "Pegar um empréstimo para crescer pode acelerar a empresa ou apertar o caixa por anos. Antes de assinar, vale responder três perguntas com números, e é isso que esta planilha faz: você preenche as premissas e ela calcula se a **dívida** se paga.\r\n\r\n## As três perguntas da planilha\r\n\r\n1. **Dá retorno vender meu produto?** Com o CAC, o ticket médio, o número de compras no tempo de vida do cliente e a margem de contribuição, a planilha calcula o LTV e o ROI sobre o custo de aquisição.\r\n2. **A dívida dá retorno?** Compara o custo total da dívida com o resultado bruto e com a margem de contribuição que o dinheiro deve gerar. As duas relações precisam ser maiores que 1.\r\n3. **Dá pra pagar?** A partir do valor, da taxa mensal e do prazo, calcula a parcela, quanto você precisa faturar a mais para pagá-la, quantas vendas isso representa e quanto investir em aquisição para gerar essas vendas.\r\n\r\n## Para quem é\r\n\r\n- Empresários avaliando empréstimo, financiamento ou linha de crédito para crescer.\r\n- Gestores financeiros que precisam justificar uma captação para os sócios.\r\n\r\n## Como usar\r\n\r\nPreencha as premissas com os números reais do seu negócio e da proposta do banco. No fim, a planilha resume a decisão em três perguntas: dá ROI? Cabe no caixa? E, se não cabe no caixa atual, as novas vendas vão suprir?",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/devo-tomar-divida-1f0af4d3.webp",
+  "cover_image_alt": "Capa da planilha Devo Tomar Dívida?",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Devo Tomar Dívida? Planilha Gratuita",
+  "meta_description": "Baixe grátis a planilha que mostra se um empréstimo vale a pena: retorno sobre o CAC, LTV, custo total da dívida, parcela e vendas necessárias para pagá-la.",
+  "faq": [
+   {
+    "answer": "Ela responde três perguntas: se vender o seu produto dá retorno, se a dívida gera mais resultado do que custa e se a parcela cabe no caixa. Com as premissas preenchidas, os cálculos são automáticos.",
+    "question": "Como a planilha ajuda a decidir sobre um empréstimo?"
+   },
+   {
+    "answer": "O CAC é quanto custa trazer um novo cliente. O LTV é quanto esse cliente deixa de margem ao longo do tempo de vida para pagar a estrutura fixa. A planilha divide um pelo outro para chegar ao ROI e indica 5 como referência ideal.",
+    "question": "O que são LTV e CAC?"
+   },
+   {
+    "answer": "É o valor da parcela da dívida, calculado a partir do valor emprestado, da taxa mensal e do prazo. A planilha mostra quanto é preciso faturar a mais, conforme a sua margem de contribuição, para que essa parcela caiba no caixa.",
+    "question": "O que é o PMT calculado na planilha?"
+   },
+   {
+    "answer": "Não. Você só preenche os campos de premissa, como CAC, ticket médio, margem, valor, taxa e prazo da dívida. As fórmulas fazem o resto.",
+    "question": "Preciso saber Excel para usar?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 5,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It answers three questions: whether selling your product pays off, whether the debt generates more than it costs and whether the installment fits your cash flow. Once the assumptions are filled in, the calculations are automatic.",
+     "question": "How does the spreadsheet help me decide on a loan?"
+    },
+    {
+     "answer": "CAC is how much it costs to bring in a new customer. LTV is how much margin that customer leaves over their lifetime to pay for your fixed structure. The spreadsheet divides one by the other to reach the ROI and points to 5 as the ideal reference.",
+     "question": "What are LTV and CAC?"
+    },
+    {
+     "answer": "It is the debt installment, calculated from the amount borrowed, the monthly rate and the term. The spreadsheet shows how much additional revenue you need, based on your contribution margin, for that installment to fit your cash flow.",
+     "question": "What is the PMT calculated in the spreadsheet?"
+    },
+    {
+     "answer": "No. You only fill in the assumption fields, such as CAC, average ticket, margin, and the amount, rate and term of the debt. The formulas do the rest.",
+     "question": "Do I need to know Excel to use it?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the spreadsheet itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Should I Take On Debt?",
+   "tagline": "Find out with numbers whether a loan pays off, fits your cash flow and how many sales it takes to repay it.",
+   "coverAlt": "Cover of the Should I Take On Debt? spreadsheet",
+   "coverUrl": "/media/demo/material-images/covers/devo-tomar-divida-48e31b75.webp",
+   "headline": "Should I take on debt? Find out whether a loan pays off and fits your cash flow before you sign",
+   "metaTitle": "Should I Take On Debt? Free Spreadsheet",
+   "descriptionMd": "Taking out a loan to grow can accelerate your company or squeeze your cash flow for years. Before you sign, it pays to answer three questions with numbers, and that is exactly what this spreadsheet does: you fill in the assumptions and it calculates whether the **debt** pays for itself.\n\n## The spreadsheet's three questions\n\n1. **Is selling my product profitable?** With your CAC, average ticket, number of purchases over the customer's lifetime and contribution margin, the spreadsheet calculates LTV and the return on acquisition cost.\n2. **Does the debt pay off?** It compares the total cost of the debt with the gross result and the contribution margin the money should generate. Both ratios need to be greater than 1.\n3. **Can I afford it?** From the amount, monthly rate and term, it calculates the installment, how much additional revenue you need to cover it, how many sales that represents and how much to invest in acquisition to generate those sales.\n\n## Who it's for\n\n- Business owners evaluating a loan, financing or credit line to grow.\n- Finance managers who need to justify borrowing to their partners.\n\n## How to use it\n\nFill in the assumptions with the real numbers of your business and the bank's offer. At the end, the spreadsheet sums up the decision in three questions: does it deliver ROI? Does it fit the cash flow? And if it doesn't fit today's cash flow, will the new sales cover it?",
+   "metaDescription": "Download the free spreadsheet that shows whether a loan is worth it: return on CAC, LTV, total cost of the debt, installment and the sales needed to repay it."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "10a897d1-a759-4a20-b815-f16120ba1eba",
+  "slug": "como-aumentar-o-valor-da-empresa",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "Como Aumentar o Valor da Sua Empresa",
+  "tagline": "Guia prático para PMEs destravarem o valuation, acelerarem o crescimento e se prepararem para um M&A.",
+  "headline": "Como aumentar o valor da sua empresa: guia prático de valuation, crescimento e M&A para PMEs",
+  "description_md": "O valor de uma empresa cresce quando ela entrega **previsibilidade de resultados**, melhora a qualidade dos ganhos e reduz as incertezas que afastam o capital. Este guia da Vispe Capital traduz práticas de equity, finanças e M&A para a realidade das PMEs brasileiras, com foco na tríade que move o **valuation**: crescimento, margem e redução de risco.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Valuation na prática:** enterprise value e equity value, fluxo de caixa livre e os principais métodos (fluxo de caixa descontado, múltiplos, transações precedentes e patrimonial), com quando usar cada um.\r\n- **Métricas para decidir com números:** CAC, LTV, payback, NRR, ROIC e WACC, com as fórmulas.\r\n- **Termômetro de Equity:** autoavaliação de 0 a 5 em controle gerencial, recorrência, unidades econômicas, governança, dependência do dono e gestão de riscos.\r\n- **Estratégias de crescimento:** crescimento orgânico, táticas de margem e crescimento alavancado (roll-up, compra de carteira e LBO), com um caso ilustrativo de provedor regional.\r\n- **Plano para os primeiros 100 dias e para 12 meses.**\r\n- **M&A passo a passo:** por que cria valor, formas e estruturas de transação, preço e formas de pagamento e a linha do tempo de um processo de 12 a 24 semanas.\r\n- **Quatro casos reais** de valuation e laudos conduzidos pela Vispe Capital, anonimizados.\r\n- **Glossário e checklists:** preparação para valuation, crescimento que vira valuation e data room do vendedor.\r\n\r\n## Para quem é\r\n\r\n- Donos de PMEs que querem saber quanto a empresa vale e como aumentar esse número.\r\n- Empresários que planejam captar, vender, comprar um concorrente ou organizar a sucessão.\r\n\r\n## Como usar\r\n\r\nComece pelo Termômetro de Equity e priorize os itens com nota abaixo de 3. Execute o plano de 100 dias, recalcule o valuation e só então avalie um movimento de M&A.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/como-aumentar-o-valor-da-empresa-88ad9e16.webp",
+  "cover_image_alt": "Capa do e-book Como Aumentar o Valor da Sua Empresa",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Como Aumentar o Valor da Empresa: Guia",
+  "meta_description": "Guia gratuito para PMEs aumentarem o valor da empresa: valuation, crescimento, margem, redução de risco, M&A, casos reais e checklists práticos.",
+  "faq": [
+   {
+    "answer": "É a estimativa do valor econômico de um negócio. Serve para decidir sobre investimentos, venda, captação, parcerias e sucessão, e mostra onde a empresa pode criar mais valor.",
+    "question": "O que é valuation e para que serve?"
+   },
+   {
+    "answer": "O guia resume em uma tríade: crescimento (ritmo, recorrência e previsibilidade), margem (bruta, de contribuição e EBITDA) e risco (concentração de clientes, dependência do dono, informalidade, passivos e contratos frágeis).",
+    "question": "O que mais influencia o valor de uma empresa?"
+   },
+   {
+    "answer": "É uma autoavaliação rápida em seis frentes: controle gerencial, recorrência de receita, unidades econômicas, governança e contratos, dependência do dono e gestão de riscos. As notas abaixo de 3 indicam por onde começar.",
+    "question": "O que é o Termômetro de Equity?"
+   },
+   {
+    "answer": "Sim, quatro casos anonimizados conduzidos pela Vispe Capital: valuation para captação, laudo de goodwill entregue em 20 dias, compra das cotas de um sócio e valuation para incorporação por outro grupo.",
+    "question": "O guia traz casos reais?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 2,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is an estimate of a business's economic value. It supports decisions on investment, sale, fundraising, partnerships and succession, and shows where the company can create more value.",
+     "question": "What is valuation and what is it for?"
+    },
+    {
+     "answer": "The guide sums it up in a triad: growth (pace, recurring revenue and predictability), margin (gross, contribution and EBITDA) and risk (customer concentration, owner dependency, informality, liabilities and weak contracts).",
+     "question": "What influences a company's value the most?"
+    },
+    {
+     "answer": "A quick self-assessment across six areas: management reporting, recurring revenue, unit economics, governance and contracts, owner dependency and risk management. Scores below 3 show where to start.",
+     "question": "What is the Equity Thermometer?"
+    },
+    {
+     "answer": "Yes, four anonymized cases conducted by Vispe Capital: a valuation for fundraising, a goodwill appraisal delivered in 20 days, the buyout of a partner's stake and a valuation for a merger into another group.",
+     "question": "Does the guide include real cases?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "How to Increase Your Company's Value",
+   "tagline": "A practical guide for small and mid-sized companies to unlock valuation, accelerate growth and prepare for M&A.",
+   "coverAlt": "Cover of the e-book How to Increase Your Company's Value",
+   "coverUrl": "/media/demo/material-images/covers/como-aumentar-o-valor-da-empresa-ba7f2492.webp",
+   "headline": "How to increase your company's value: a practical guide to valuation, growth and M&A for SMEs",
+   "metaTitle": "How to Increase Your Company's Value",
+   "descriptionMd": "A company's value grows when it delivers **predictable results**, improves the quality of its earnings and reduces the uncertainty that keeps capital away. This Vispe Capital guide translates equity, finance and M&A practices to the reality of Brazilian small and mid-sized companies, focusing on the triad that drives **valuation**: growth, margin and risk reduction.\n\n## What's inside\n\n- **Valuation in practice:** enterprise value and equity value, free cash flow and the main methods (discounted cash flow, multiples, precedent transactions and asset-based), with when to use each one.\n- **Metrics to decide with numbers:** CAC, LTV, payback, NRR, ROIC and WACC, with their formulas.\n- **The Equity Thermometer:** a 0-to-5 self-assessment covering management reporting, recurring revenue, unit economics, governance, owner dependency and risk management.\n- **Growth strategies:** organic growth, margin tactics and leveraged growth (roll-ups, portfolio acquisitions and LBOs), with an illustrative case of a regional internet provider.\n- **A plan for the first 100 days and for 12 months.**\n- **M&A step by step:** why it creates value, transaction forms and structures, price and payment methods, and the timeline of a 12-to-24-week process.\n- **Four real cases** of valuations and appraisal reports conducted by Vispe Capital, anonymized.\n- **Glossary and checklists:** valuation readiness, growth that turns into valuation and the seller's data room.\n\n## Who it's for\n\n- Owners of small and mid-sized companies who want to know what their company is worth and how to increase that number.\n- Business owners planning to raise capital, sell, buy a competitor or organize succession.\n\n## How to use it\n\nStart with the Equity Thermometer and prioritize items scored below 3. Run the 100-day plan, recalculate your valuation and only then consider an M&A move.",
+   "metaDescription": "Free guide for small and mid-sized companies to increase their value: valuation, growth, margin, risk reduction, M&A, real cases and practical checklists."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "cd3c3742-6721-4cf6-8578-7277070ce27b",
+  "slug": "checklist-reforma-tributaria",
+  "type": "Checklist",
+  "format": "checklist",
+  "title": "Checklist de transição para a Reforma Tributária",
+  "tagline": "Roteiro prático e estratégico para proteger seu caixa e garantir a conformidade.",
+  "headline": "Roteiro prático e estratégico para proteger seu caixa e garantir a conformidade na Reforma Tributária",
+  "description_md": "Entender a teoria da nova legislação não garante que sua empresa continuará lucrativa. O desafio real é preparar seus sistemas, rever preços, adaptar o fluxo financeiro ao Split Payment e escolher o regime tributário certo antes dos prazos fatais. O Checklist de Transição resolve isso.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Auditoria do Ano-Teste**: Como validar emissão de IBS/CBS e cadastro mestre no ERP\r\n- **Prazos Legais Críticos**: Matriz de tomada de decisão para o Simples Híbrido\r\n- **Modelagem de Caixa & Split Payment**: Preparação financeira para a retenção na fonte da CBS\r\n- **Ajustes em Contratos e Precificação**: Como repassar a nova carga B2B/B2C sem perder margem\r\n- **Sistemas, Compliance & KPIs**: Checklist de virada de chave para equipe fiscal e TI\r\n\r\n## Desenhado para ser o seu guia operacional contínuo, não uma leitura teórica\r\n\r\nCada pilar do guia traz checklists acionáveis com etapas passo a passo organizadas em ordem cronológica. A transição tributária não acontece do dia para a noite, requer ajustes contínuos de sistemas, contratos e modelagem financeira para manter sua empresa saudável e capitalizada.\r\n\r\n- **Auditoria de Cadastro & ERP**: Frequência: Mensal / Trimestral · Prioridade: Alta · Foco da ação: Eliminação de erros de IBS/CBS e NCM\r\n- **Opção pelo Simples Híbrido**: Frequência: Prazo Fixo (Setembro) · Prioridade: Crítica (Legal) · Foco da ação: Simulação de competitividade B2B\r\n- **Impacto do Split Payment no Caixa**: Frequência: Mensal · Prioridade: Crítica · Foco da ação: Projeção de retenção imediata em PIX/Cartão\r\n- **Repaginação de Contratos Longos**: Frequência: Semestral · Prioridade: Média · Foco da ação: Inclusão de cláusulas de IBS, CBS e IS",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/checklist-reforma-tributaria-d5087235.webp",
+  "cover_image_alt": "Capa: Checklist de transição para a Reforma Tributária",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Checklist da Reforma Tributária para PMEs",
+  "meta_description": "Baixe grátis o checklist de transição para a Reforma Tributária: IBS/CBS no ERP, Simples Híbrido, split payment, contratos e preços para PMEs.",
+  "faq": [
+   {
+    "answer": "O material foi desenhado especificamente para CEOs, CFOs, diretores e gestores fiscais de Pequenas e Médias Empresas (PMEs) dos segmentos de Indústria, Comércio, Serviços, E-commerce e Tecnologia. Se a sua empresa emite notas fiscais e precisa se adequar às novas regras de IBS/CBS, este guia é essencial.",
+    "question": "Este checklist é indicado para qual porte de empresa?"
+   },
+   {
+    "answer": "A contabilidade externa cuida do cumprimento das obrigações fiscais. No entanto, decisões estratégicas sobre margem de lucro, precificação de produtos, alteração de contratos B2B e impacto do Split Payment no caixa são de responsabilidade da gestão interna e da controladoria do negócio.",
+    "question": "Minha contabilidade externa já não cuida da Reforma Tributária?"
+   },
+   {
+    "answer": "A legislação exige que a opção pelo modelo Híbrido (no qual a empresa recolhe o IBS/CBS por fora para transferir créditos integrais a clientes B2B) seja formalizada com antecedência. A escolha é irretratável e exige simulação numérica prévia para não destruir sua margem.",
+    "question": "Por que a decisão do Simples Híbrido precisa ser tomada até setembro?"
+   },
+   {
+    "answer": "Sim, 100% gratuito. A Vispe Capital disponibiliza este manual operacional em PDF como parte do nosso compromisso de entregar inteligência financeira estratégica para PMEs brasileiras.",
+    "question": "O e-book é realmente gratuito? Terei que pagar algo depois?"
+   },
+   {
+    "answer": "Atuamos na modelagem financeira para a Reforma Tributária, simulação do Simples Híbrido vs. Regular, reestruturação de controladoria e CFO as a Service. Ajudamos seu negócio a antecipar cenários e blindar a lucratividade durante toda a transição.",
+    "question": "Como a Vispe Capital pode ajudar minha empresa além do e-book?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 10,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It was designed specifically for CEOs, CFOs, directors and tax managers of small and mid-sized companies in manufacturing, retail, services, e-commerce and technology. If your company issues invoices in Brazil and needs to adapt to the new IBS/CBS rules, this guide is essential.",
+     "question": "What size of company is this checklist for?"
+    },
+    {
+     "answer": "Your external accountant handles tax compliance. However, strategic decisions on profit margin, product pricing, changes to B2B contracts and the impact of split payment on cash are the responsibility of the company's management and controlling team.",
+     "question": "Doesn't my external accountant already handle the tax reform?"
+    },
+    {
+     "answer": "The law requires the hybrid option (in which the company pays IBS/CBS separately to pass full credits on to B2B customers) to be formalized in advance. The choice is irrevocable and requires a prior numerical simulation so it doesn't destroy your margin.",
+     "question": "Why does the hybrid Simples decision need to be made by September?"
+    },
+    {
+     "answer": "We work on financial modeling for the tax reform, hybrid versus regular Simples simulations, controlling restructuring and CFO as a Service, helping your business anticipate scenarios and protect profitability throughout the transition.",
+     "question": "How can Vispe Capital help my company beyond the checklist?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the checklist itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Brazil Tax Reform Transition Checklist",
+   "tagline": "A practical, strategic roadmap to protect your cash and stay compliant during Brazil's tax reform.",
+   "coverAlt": "Cover: Brazil Tax Reform Transition Checklist",
+   "coverUrl": "/media/demo/material-images/covers/checklist-reforma-tributaria-d64206e8.webp",
+   "headline": "A practical, strategic roadmap to protect your cash and stay compliant during Brazil's tax reform",
+   "metaTitle": "Brazil Tax Reform Checklist for SMEs",
+   "descriptionMd": "Understanding the theory of the new legislation doesn't guarantee your company will stay profitable. The real challenge is preparing your systems, reviewing prices, adapting cash flow to split payment and choosing the right tax regime before the hard deadlines. The Transition Checklist solves that.\n\n## What's inside\n\n- **Test-year audit**: how to validate IBS/CBS invoicing and master data in your ERP\n- **Critical legal deadlines**: a decision matrix for the hybrid Simples option\n- **Cash modeling & split payment**: financial preparation for CBS withholding at source\n- **Contract and pricing adjustments**: how to pass on the new B2B/B2C tax burden without losing margin\n- **Systems, compliance & KPIs**: a go-live checklist for tax and IT teams\n\n## Designed as your ongoing operating guide, not a theoretical read\n\nEach pillar of the guide brings actionable checklists with step-by-step tasks in chronological order. The tax transition doesn't happen overnight: it requires ongoing adjustments to systems, contracts and financial modeling to keep your company healthy and capitalized.\n\n- **Master data & ERP audit**: Frequency: Monthly / Quarterly · Priority: High · Focus: eliminating IBS/CBS and NCM errors\n- **Hybrid Simples option**: Frequency: Fixed deadline (September) · Priority: Critical (legal) · Focus: B2B competitiveness simulation\n- **Split payment impact on cash**: Frequency: Monthly · Priority: Critical · Focus: projecting immediate withholding on PIX and card payments\n- **Rewriting long-term contracts**: Frequency: Semiannual · Priority: Medium · Focus: adding IBS, CBS and IS clauses",
+   "metaDescription": "Free checklist for Brazil's tax reform transition: IBS/CBS in your ERP, the hybrid Simples option, split payment, contracts and pricing for SMEs."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "c39337fe-1922-4a9b-ac46-270df422e4e4",
+  "slug": "checklist-preparacao-ma",
+  "type": "Checklist",
+  "format": "checklist",
+  "title": "Checklist de Preparação para M&A",
+  "tagline": "Arrumar a casa antes de vender a empresa maximiza o valor do negócio e reduz riscos de cancelamento do acordo. Confira a lista completa de preparação.",
+  "headline": "Checklist de Preparação para M&A (Vendor Readiness): como preparar sua empresa para uma venda de sucesso",
+  "description_md": "Preparar uma empresa para um processo de M&A é como preparar um atleta para uma final de campeonato: a vitória é decidida muito antes de entrar em campo. Tentar vender um negócio sem a devida preparação destrói o valor da transação e expõe a empresa a riscos desnecessários. O Checklist de Preparação para M&A (*Vendor Readiness*) organiza a \"arrumação da casa\" (*housekeeping*), guiando a construção de um *Data Room* limpo e transformando sua empresa em um ativo líquido, seguro e altamente atrativo para os melhores compradores.\n\n**O que você vai encontrar**\n\n- **Governança e Estrutura Jurídica:** Mapeamento de atos societários, contratos-chave, propriedade intelectual e passivos.\n\n- **Finanças e Controladoria:** Organização de balanços, EBITDA normalizado e projeções financeiras realistas.\n\n- **Gestão Comercial e Operacional:** Estruturação de organograma, revisão de vínculos trabalhistas e mitigação de dependências.\n\n- **Dicas Práticas para o Empresário:** Ações imediatas para pensar como comprador, separar finanças pessoais e construir a narrativa do negócio.\n\n- **Guia para Construção de Equity Story:** Orientações para resumir a tese de crescimento do negócio em uma narrativa convincente.\n\nDesenhada para orientação estratégica de parceiros e empresários, esta lista serve como um roteiro prático para preparar o negócio antes de iniciar as negociações. O checklist é 100% aplicável para diagnósticos rápidos, permitindo mapear contingências, ajustar a operação e garantir a máxima valorização da companhia na hora da venda.\n\n- **Governança & Jurídico:** Frequência: Pontual / Pré-M&A · Prioridade: Crítica · Objetivo na planilha: Garantir regularidade societária, contratos vigentes e proteção de PI\n\n- **Finanças & Controladoria:** Frequência: Mensal / Pré-M&A · Prioridade: Crítica · Objetivo na planilha: Normalizar o EBITDA, mapear endividamento e projetar o *Business Plan*\n\n- **Operações & Pessoas:** Frequência: Contínua / Pré-M&A · Prioridade: Alta · Objetivo na planilha: Mapear riscos trabalhistas, organograma e mitigar dependências operacionais\n\n- **Estratégia & Equity Story:** Frequência: Pré-M&A · Prioridade: Alta · Objetivo na planilha: Consolidar a tese de investimento e os pilares de crescimento para os compradores\n\n- **Ações Imediatas do Empresário:** Frequência: Imediata · Prioridade: Alta · Objetivo na planilha: Promover a profissionalização da gestão e a separação rígida de contas",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/checklist-preparacao-ma-8664ca44.webp",
+  "cover_image_alt": "Capa: Checklist de preparação para M&A",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Checklist de Preparação para M&A",
+  "meta_description": "Prepare sua empresa para fusões e aquisições. Baixe o checklist de Vendor Readiness e monte um Data Room atrativo para os melhores compradores.",
+  "faq": [
+   {
+    "answer": "É o processo de preparação prévia que a empresa vendedora realiza para organizar finanças, contratos e governança. Isso acelera a auditoria (Due Diligence), reduz riscos de redução de preço e aumenta o valor percebido do negócio pelos compradores.",
+    "question": "O que significa \"Vendor Readiness\" no contexto de M&A?"
+   },
+   {
+    "answer": "O EBITDA normalizado é o cálculo do lucro operacional ajustado, removendo receitas e despesas não recorrentes ou pessoais dos sócios. Esse número é a principal métrica utilizada pelos investidores para precificar a empresa na negociação.",
+    "question": "O que é o EBITDA Normalizado e por que ele é crucial?"
+   },
+   {
+    "answer": "Despesas pessoais pagas pela empresa indicam desorganização financeira e reduzem diretamente o EBITDA auditável. Separar as contas demonstra maturidade de gestão e garante que o comprador enxergue a real capacidade de geração de caixa do negócio.",
+    "question": "Por que devo separar as finanças pessoais das finanças da empresa antes de vender?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 1,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is the preparation the selling company carries out in advance to organize its finances, contracts and governance. It speeds up due diligence, reduces the risk of price cuts and increases the business's perceived value for buyers.",
+     "question": "What does Vendor Readiness mean in M&A?"
+    },
+    {
+     "answer": "Normalized EBITDA is adjusted operating profit, removing non-recurring revenue and expenses and the partners' personal expenses. It is the main metric investors use to price the company in a negotiation.",
+     "question": "What is normalized EBITDA and why is it crucial?"
+    },
+    {
+     "answer": "Personal expenses paid by the company signal financial disorganization and directly reduce auditable EBITDA. Separating the accounts shows management maturity and ensures the buyer sees the business's real cash-generating capacity.",
+     "question": "Why should I separate personal and business finances before selling?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the checklist itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "M&A Readiness Checklist",
+   "tagline": "Getting your house in order before selling the company maximizes its value and reduces the risk of the deal falling through. See the full readiness list.",
+   "coverAlt": "Cover: M&A Readiness Checklist",
+   "coverUrl": "/media/demo/material-images/covers/checklist-preparacao-ma-6feae0c6.webp",
+   "headline": "M&A Readiness Checklist (Vendor Readiness): how to prepare your company for a successful sale",
+   "metaTitle": "M&A Readiness Checklist",
+   "descriptionMd": "Preparing a company for an M&A process is like preparing an athlete for a championship final: the win is decided long before stepping onto the field. Trying to sell a business without proper preparation destroys deal value and exposes the company to unnecessary risks. The M&A Readiness Checklist (*Vendor Readiness*) organizes your housekeeping, guiding you through building a clean *data room* and turning your company into a liquid, safe and highly attractive asset for the best buyers.\n\n**What's inside**\n\n- **Governance and legal structure:** mapping corporate records, key contracts, intellectual property and liabilities.\n\n- **Finance and controlling:** organizing balance sheets, normalized EBITDA and realistic financial projections.\n\n- **Commercial and operational management:** structuring the org chart, reviewing employment ties and reducing dependencies.\n\n- **Practical tips for the owner:** immediate actions to think like a buyer, separate personal finances and build the business's narrative.\n\n- **Guide to building an equity story:** guidance to sum up the business's growth thesis in a compelling narrative.\n\nDesigned for strategic guidance of partners and business owners, this list is a practical roadmap to prepare the business before negotiations start. The checklist works for quick diagnoses, letting you map contingencies, adjust the operation and secure maximum value at the time of sale.\n\n- **Governance & legal:** Frequency: One-off / Pre-M&A · Priority: Critical · Goal: ensure corporate compliance, valid contracts and IP protection\n\n- **Finance & controlling:** Frequency: Monthly / Pre-M&A · Priority: Critical · Goal: normalize EBITDA, map debt and project the *business plan*\n\n- **Operations & people:** Frequency: Ongoing / Pre-M&A · Priority: High · Goal: map labor risks, the org chart and reduce operational dependencies\n\n- **Strategy & equity story:** Frequency: Pre-M&A · Priority: High · Goal: consolidate the investment thesis and growth pillars for buyers\n\n- **Owner's immediate actions:** Frequency: Immediate · Priority: High · Goal: professionalize management and strictly separate accounts",
+   "metaDescription": "Prepare your company for mergers and acquisitions. Download the vendor readiness checklist and build a data room that attracts the best buyers."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "f8be9ed3-3f0d-4903-a899-4a6b8f351c0a",
+  "slug": "fechamento-mensal-e-dre",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Fechamento Mensal e DRE",
+  "tagline": "Feche o caixa do mês, concilie com o extrato e veja a DRE gerencial com margens, EBITDA e benchmarks em uma só planilha.",
+  "headline": "Planilha de fechamento mensal e DRE gerencial para conciliar o caixa e acompanhar as margens mês a mês",
+  "description_md": "O **fechamento mensal** é o rito que transforma o extrato bancário em decisão. Esta planilha conecta as contas pagas e recebidas do mês à **DRE gerencial**, concilia o caixa inicial com o caixa final e calcula automaticamente lucro bruto, margens, EBITDA e resultado líquido, com uma coluna de benchmark para comparar cada linha com faixas de referência.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Aba Fechamento:** entradas, saídas e resultado de janeiro a dezembro; caixa inicial, aportes e empréstimos e caixa final para conciliar com os extratos; endividamento e dívida líquida; e análise da base de clientes, com ativações, churn e adições líquidas.\r\n- **Aba DRE:** receita bruta, deduções, receita líquida, custos, lucro bruto, despesas, EBITDA, resultado financeiro, IR e CSLL, lucro líquido e o resultado depois de CAPEX, amortização de dívidas e distribuição de lucros, sempre com o percentual de cada linha e o benchmark.\r\n- **Aba De_para:** vincula as categorias do seu ERP às linhas da DRE.\r\n- **Aba Contas pagas:** área para colar ou lançar as movimentações do mês, com os campos de uma exportação de ERP.\r\n- **Aba Gráficos:** tendências de faturamento e custos para as reuniões com os sócios.\r\n\r\n## Para quem é\r\n\r\n- Empresários que querem fechar o mês com números confiáveis.\r\n- Gestores financeiros e de controladoria que precisam conciliar caixa e DRE.\r\n- Empresas com receita recorrente: a estrutura e os benchmarks partem da operação de um provedor de internet e se adaptam a outros negócios.\r\n\r\n## Como usar\r\n\r\n1. Configure a aba De_para com as contas de faturamento, custos e despesas que você usa.\r\n2. Lance ou cole as contas pagas e recebidas do mês.\r\n3. Na aba Fechamento, informe o caixa inicial e eventuais aportes e confira se o caixa final bate com os extratos.\r\n4. Acompanhe a DRE e os gráficos para decidir com base nos números do mês.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/fechamento-mensal-e-dre-503af269.webp",
+  "cover_image_alt": "Capa da planilha Fechamento Mensal e DRE",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Planilha de Fechamento Mensal e DRE Grátis",
+  "meta_description": "Baixe grátis a planilha de fechamento mensal e DRE gerencial: concilie o caixa, mapeie as contas no de-para e acompanhe margens e EBITDA com benchmarks.",
+  "faq": [
+   {
+    "answer": "O fechamento confere se as entradas e saídas do mês explicam a variação entre o caixa inicial e o final, batendo com o extrato. A DRE reorganiza as mesmas movimentações em receita, custos, despesas e margens, mostrando se a operação dá resultado.",
+    "question": "Qual a diferença entre o fechamento de caixa e a DRE na planilha?"
+   },
+   {
+    "answer": "Ela liga as categorias que você usa no ERP ou no dia a dia às linhas da DRE gerencial. Configurada uma vez, toda movimentação lançada já cai na linha certa da DRE.",
+    "question": "Para que serve a aba De_para?"
+   },
+   {
+    "answer": "É uma coluna com faixas de referência para cada linha, como margem bruta de 55% a 65% e margem EBITDA de 40% a 55%. A estrutura da planilha parte de um provedor de internet; em outros setores, use as faixas como ponto de partida e ajuste às suas metas.",
+    "question": "O que são os benchmarks da DRE?"
+   },
+   {
+    "answer": "Não. Você pode lançar as movimentações à mão. Se usa um ERP, basta colar a exportação de contas pagas e recebidas e configurar o de-para.",
+    "question": "Preciso de um ERP para usar a planilha?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 12,
+  "published_at": "2026-10-16T15:09:39.657+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "The close checks whether the month's inflows and outflows explain the change between opening and closing cash, matching your bank statement. The income statement reorganizes the same transactions into revenue, costs, expenses and margins, showing whether the business is profitable.",
+     "question": "What is the difference between the cash close and the income statement in the spreadsheet?"
+    },
+    {
+     "answer": "It links the categories you use in your ERP or day to day to the lines of the management income statement. Once it is set up, every transaction you enter lands on the right line.",
+     "question": "What is the mapping tab for?"
+    },
+    {
+     "answer": "A column with reference ranges for each line, such as a gross margin of 55% to 65% and an EBITDA margin of 40% to 55%. The spreadsheet is based on an internet service provider; in other industries, use the ranges as a starting point and adjust them to your goals.",
+     "question": "What are the income statement benchmarks?"
+    },
+    {
+     "answer": "No. You can enter transactions by hand. If you use an ERP, just paste its payments and receipts export and set up the mapping.",
+     "question": "Do I need an ERP to use the spreadsheet?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the spreadsheet itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Monthly Close and Income Statement",
+   "tagline": "Close the month's cash, reconcile it with your bank statement and see the management income statement with margins, EBITDA and benchmarks in one spreadsheet.",
+   "coverAlt": "Cover of the Monthly Close and Income Statement spreadsheet",
+   "coverUrl": "/media/demo/material-images/covers/fechamento-mensal-e-dre-2e3ac325.webp",
+   "headline": "A monthly close and management income statement spreadsheet to reconcile cash and track margins month by month",
+   "metaTitle": "Free Monthly Close & Income Statement Sheet",
+   "descriptionMd": "The **monthly close** is the routine that turns a bank statement into decisions. This spreadsheet connects the month's payments and receipts to the **management income statement**, reconciles opening and closing cash and automatically calculates gross profit, margins, EBITDA and net income, with a benchmark column to compare each line against reference ranges.\n\n## What's inside\n\n- **Close tab:** inflows, outflows and results from January to December; opening cash, capital contributions and loans, and closing cash to reconcile with your bank statements; total and net debt; and a customer base analysis with activations, churn and net additions.\n- **Income statement tab:** gross revenue, deductions, net revenue, costs, gross profit, expenses, EBITDA, financial result, income taxes, net income and the result after CAPEX, debt repayment and profit distribution, always with each line's percentage and benchmark.\n- **Mapping tab:** links the categories in your ERP to the income statement lines.\n- **Payments tab:** an area to paste or enter the month's transactions, with the fields of an ERP export.\n- **Charts tab:** revenue and cost trends for meetings with your partners.\n\n## Who it's for\n\n- Business owners who want to close the month with reliable numbers.\n- Finance and controlling managers who need to reconcile cash and the income statement.\n- Companies with recurring revenue: the structure and benchmarks come from an internet service provider and can be adapted to other businesses.\n\n## How to use it\n\n1. Set up the mapping tab with the revenue, cost and expense accounts you use.\n2. Enter or paste the month's payments and receipts.\n3. On the Close tab, enter opening cash and any capital contributions, then check that closing cash matches your bank statements.\n4. Follow the income statement and the charts to decide based on the month's numbers.",
+   "metaDescription": "Download the free monthly close and income statement spreadsheet: reconcile cash, map your accounts and track margins and EBITDA against benchmarks."
+  },
+  "created_at": "2026-10-16T15:09:39.657+00:00",
+  "updated_at": "2026-10-16T15:09:39.657+00:00"
+ },
+ {
+  "id": "b43c1bdd-9689-41a7-b409-f22d6a3625c5",
+  "slug": "cemiterio-de-empresas",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "O Cemitério de Empresas",
+  "tagline": "Leia se você não quer que a sua empresa esteja aqui.",
+  "headline": "O Cemitério de Empresas: o que a queda de Theranos, FTX, WeWork e Americanas ensina sobre gestão",
+  "description_md": "Grandes empresas raramente morrem de repente. Na maioria dos casos, o declínio é **autoinfligido**: arrogância, crescimento sem disciplina, negação dos riscos e falhas de governança que ficam escondidas enquanto a receita cresce. Este e-book faz a autópsia de casos emblemáticos para extrair \"anticorpos\" de gestão, ou seja, o que a sua empresa precisa evitar e o que fazer para não terminar no cemitério.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Os cinco estágios do declínio**, com base em *How the Mighty Fall*, de Jim Collins: do excesso de confiança à entrega à irrelevância.\r\n- **Seis autópsias:** a fraude e a cultura do medo na Theranos; a megalomania do Grupo X; o culto à personalidade na WeWork; o vácuo de governança na FTX; o rombo contábil nas Lojas Americanas; e a corrida bancária digital do Silicon Valley Bank.\r\n- **Três recuperações:** como IBM, Best Buy e LEGO olharam para o abismo e conseguiram voltar.\r\n- **Manual de sobrevivência:** o caminho do declínio comparado ao caminho da resiliência em cultura, liderança, estratégia, governança, finanças e realidade, com quatro recomendações finais.\r\n\r\n## Para quem é\r\n\r\n- Fundadores, sócios e conselheiros que querem reconhecer sinais de alerta antes que virem crise.\r\n- Gestores interessados em governança, controles internos e crescimento sustentável.\r\n\r\n## Como usar\r\n\r\nLeia os cinco estágios e compare com o momento da sua empresa. Depois, use o quadro do manual de sobrevivência para avaliar cultura, governança e finanças e definir os primeiros ajustes.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/cemiterio-de-empresas-d9f2c52e.webp",
+  "cover_image_alt": "Capa do e-book O Cemitério de Empresas",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "O Cemitério de Empresas: E-book Gratuito",
+  "meta_description": "E-book gratuito sobre por que grandes empresas quebram: os 5 estágios do declínio, os casos Theranos, FTX, WeWork e Americanas e as lições para a sua empresa.",
+  "faq": [
+   {
+    "answer": "É uma análise de por que organizações que pareciam invencíveis entraram em colapso. A partir de casos reais, o e-book mostra os padrões de gestão que levam ao declínio e as práticas que ajudam uma empresa a se manter de pé.",
+    "question": "Do que trata o e-book O Cemitério de Empresas?"
+   },
+   {
+    "answer": "Theranos, Grupo X, WeWork, FTX, Lojas Americanas e Silicon Valley Bank, como casos de queda. IBM, Best Buy e LEGO aparecem como exemplos de recuperação.",
+    "question": "Quais empresas são analisadas?"
+   },
+   {
+    "answer": "Segundo Jim Collins: o excesso de confiança proveniente do sucesso, a busca indisciplinada por mais, a negação de riscos e perigos, a luta desesperada pela salvação e a entrega à irrelevância ou à morte.",
+    "question": "Quais são os cinco estágios do declínio?"
+   },
+   {
+    "answer": "Os padrões se repetem em qualquer porte. O e-book recomenda institucionalizar o ceticismo, tratar a integridade dos dados como inegociável, não crescer mais rápido do que a capacidade de contratar as pessoas certas e não confundir valorização com valor real.",
+    "question": "O que uma PME pode aprender com a queda de gigantes?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 8,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It analyzes why organizations that seemed invincible collapsed. Using real cases, the e-book shows the management patterns that lead to decline and the practices that help a company stay standing.",
+     "question": "What is The Company Graveyard e-book about?"
+    },
+    {
+     "answer": "Theranos, Grupo X, WeWork, FTX, Lojas Americanas and Silicon Valley Bank as cases of collapse, and IBM, Best Buy and LEGO as examples of recovery.",
+     "question": "Which companies are analyzed?"
+    },
+    {
+     "answer": "According to Jim Collins: hubris born of success, the undisciplined pursuit of more, denial of risk and peril, grasping for salvation, and capitulation to irrelevance or death.",
+     "question": "What are the five stages of decline?"
+    },
+    {
+     "answer": "The patterns repeat at any size. The e-book recommends institutionalizing skepticism, treating data integrity as non-negotiable, never growing faster than your ability to hire the right people and not confusing valuation with real value.",
+     "question": "What can a small or mid-sized company learn from the fall of giants?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "The Company Graveyard",
+   "tagline": "Read this if you don't want your company to end up here.",
+   "coverAlt": "Cover of the e-book The Company Graveyard",
+   "coverUrl": "/media/demo/material-images/covers/cemiterio-de-empresas-110f8b7b.webp",
+   "headline": "The Company Graveyard: what the fall of Theranos, FTX, WeWork and Americanas teaches about management",
+   "metaTitle": "The Company Graveyard: Free E-book",
+   "descriptionMd": "Big companies rarely die suddenly. In most cases, the decline is **self-inflicted**: arrogance, undisciplined growth, denial of risk and governance failures that stay hidden while revenue keeps growing. This e-book performs an autopsy of landmark cases to extract management \"antibodies\": what your company must avoid and what to do so it doesn't end up in the graveyard.\n\n## What's inside\n\n- **The five stages of decline**, based on Jim Collins's *How the Mighty Fall*: from hubris born of success to capitulation to irrelevance.\n- **Six autopsies:** fraud and the culture of fear at Theranos; the megalomania of Brazil's Grupo X; the personality cult at WeWork; the governance vacuum at FTX; the accounting hole at Lojas Americanas; and the digital bank run at Silicon Valley Bank.\n- **Three comebacks:** how IBM, Best Buy and LEGO looked into the abyss and made it back.\n- **A survival manual:** the path to decline compared with the path to resilience in culture, leadership, strategy, governance, finance and reality, with four final recommendations.\n\n## Who it's for\n\n- Founders, partners and board members who want to spot warning signs before they become a crisis.\n- Managers interested in governance, internal controls and sustainable growth.\n\n## How to use it\n\nRead the five stages and compare them with where your company is today. Then use the survival manual's framework to assess culture, governance and finance and define the first adjustments.",
+   "metaDescription": "Free e-book on why big companies collapse: the 5 stages of decline, the Theranos, FTX, WeWork and Americanas cases and the lessons for your own company."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "9124ae6a-154c-45ba-9bce-a2ae2e2829b7",
+  "slug": "analise-critica-empresarial",
+  "type": "Prompt",
+  "format": "prompt",
+  "title": "Prompt de Análise Crítica Empresarial",
+  "tagline": "Um prompt pronto para a IA analisar a saúde financeira da sua empresa e sugerir ações, indicadores e um roteiro de revisão mensal.",
+  "headline": "Prompt de IA para um diagnóstico financeiro da sua empresa em minutos",
+  "description_md": "Um bom **prompt** transforma a inteligência artificial em um consultor financeiro de bolso. Este material traz um prompt pronto, escrito pela Vispe Capital, para você colar no seu assistente de IA (como ChatGPT, Gemini ou Claude), preencher com os números do seu negócio e receber um diagnóstico estruturado da saúde financeira da empresa.\r\n\r\n## O que o prompt pede para a IA entregar\r\n\r\n1. Uma análise crítica da situação atual da empresa.\r\n2. Três estratégias práticas e imediatas para melhorar o fluxo de caixa ou reduzir custos sem perder qualidade.\r\n3. Os indicadores financeiros (KPIs) que valem a pena acompanhar toda semana naquele tipo de negócio.\r\n4. Um modelo de perguntas para o próprio empresário responder no fim de cada mês.\r\n\r\n## O que você informa\r\n\r\n- Segmento ou nicho e modelo de receita: venda única, assinatura mensal ou prestação de serviços.\r\n- Faturamento médio mensal, principais custos fixos e variáveis e a margem de lucro atual, se souber.\r\n- O maior gargalo de hoje, como clientes que demoram a pagar, estoque parado, margem baixa ou falta de capital de giro.\r\n\r\n## Para quem é\r\n\r\n- Empresários e gestores que querem um primeiro diagnóstico rápido antes de uma conversa com o contador ou o time financeiro.\r\n- Quem já usa IA no dia a dia e quer respostas mais objetivas sobre o próprio negócio.\r\n\r\n## Como usar\r\n\r\nCopie o prompt, troque os exemplos entre colchetes pelos dados reais da sua empresa e envie para a IA. Use a resposta como ponto de partida: valide números e sugestões com quem conhece a operação antes de decidir.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/analise-critica-empresarial-eb5231a0.webp",
+  "cover_image_alt": "Capa do Prompt de Análise Crítica Empresarial",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Prompt de IA para Diagnóstico Financeiro",
+  "meta_description": "Baixe grátis o prompt da Vispe para uma IA analisar a saúde financeira da sua empresa e sugerir ações de caixa, indicadores e perguntas de revisão mensal.",
+  "faq": [
+   {
+    "answer": "É a instrução escrita que você envia para um assistente de inteligência artificial. Um prompt bem estruturado define o papel da IA, o contexto e o formato da resposta, o que torna o resultado muito mais útil.",
+    "question": "O que é um prompt?"
+   },
+   {
+    "answer": "Em qualquer assistente de IA de conversa, como ChatGPT, Gemini ou Claude. O prompt é só texto: basta copiar, preencher com os dados da sua empresa e enviar.",
+    "question": "Em qual inteligência artificial posso usar o prompt?"
+   },
+   {
+    "answer": "Segmento e modelo de receita, faturamento médio mensal, principais custos fixos e variáveis, a margem de lucro se você souber, e o maior gargalo atual do negócio.",
+    "question": "Que informações preciso ter em mãos?"
+   },
+   {
+    "answer": "Não. A IA trabalha apenas com os dados que você informa e pode errar. O prompt serve para um diagnóstico inicial e para organizar as perguntas certas; as decisões devem ser validadas com quem conhece a operação.",
+    "question": "A análise da IA substitui um consultor financeiro?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 9,
+  "published_at": "2026-10-20T12:40:07.255+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is the written instruction you send to an artificial intelligence assistant. A well-structured prompt defines the AI's role, the context and the format of the answer, which makes the result far more useful.",
+     "question": "What is a prompt?"
+    },
+    {
+     "answer": "Any conversational AI assistant, such as ChatGPT, Gemini or Claude. The prompt is plain text: just copy it, fill in your company's data and send it.",
+     "question": "Which AI can I use the prompt with?"
+    },
+    {
+     "answer": "Your industry and revenue model, average monthly revenue, main fixed and variable costs, your profit margin if you know it, and the business's biggest bottleneck today.",
+     "question": "What information do I need at hand?"
+    },
+    {
+     "answer": "No. The AI only works with the data you provide and can be wrong. The prompt is meant for an initial diagnosis and to frame the right questions; decisions should be validated with people who know the operation.",
+     "question": "Does the AI's analysis replace a financial consultant?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the prompt itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Business Critical Analysis Prompt",
+   "tagline": "A ready-to-use prompt for AI to analyze your company's financial health and suggest actions, KPIs and a monthly review routine.",
+   "coverAlt": "Cover of the Business Critical Analysis Prompt",
+   "coverUrl": "/media/demo/material-images/covers/analise-critica-empresarial-6076169b.webp",
+   "headline": "An AI prompt for a financial diagnosis of your company in minutes",
+   "metaTitle": "AI Prompt for a Financial Health Check",
+   "descriptionMd": "A good **prompt** turns artificial intelligence into a pocket financial consultant. This material gives you a ready-to-use prompt, written by Vispe Capital, to paste into your AI assistant (such as ChatGPT, Gemini or Claude), fill in with your business numbers and get a structured diagnosis of your company's financial health.\n\n## What the prompt asks the AI to deliver\n\n1. A critical analysis of the company's current situation.\n2. Three practical, immediate strategies to improve cash flow or cut costs without losing quality.\n3. The financial indicators (KPIs) worth tracking every week for that type of business.\n4. A set of questions for the business owner to answer at the end of every month.\n\n## What you provide\n\n- Industry or niche and revenue model: one-off sales, monthly subscription or services.\n- Average monthly revenue, main fixed and variable costs and your current profit margin, if you know it.\n- Your biggest bottleneck today, such as customers who pay late, idle inventory, low margins or lack of working capital.\n\n## Who it's for\n\n- Business owners and managers who want a quick first diagnosis before a conversation with their accountant or finance team.\n- People who already use AI day to day and want more objective answers about their own business.\n\n## How to use it\n\nCopy the prompt, replace the examples in brackets with your company's real data and send it to the AI. Use the answer as a starting point: validate the numbers and suggestions with people who know the operation before deciding.",
+   "metaDescription": "Download Vispe's free prompt so an AI can analyze your company's financial health and suggest cash actions, weekly KPIs and monthly review questions."
+  },
+  "created_at": "2026-10-20T12:40:07.255+00:00",
+  "updated_at": "2026-10-20T12:40:07.255+00:00"
+ },
+ {
+  "id": "2e3fbb9a-3661-4b07-a883-7eda32603ae4",
+  "slug": "jogo-de-gente-grande",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "Jogo de Gente Grande",
+  "tagline": "Como PMEs podem multiplicar valor com M&A: estratégia, etapas, estruturas, valuation, contratos e riscos.",
+  "headline": "Jogo de Gente Grande: como PMEs podem multiplicar valor com fusões e aquisições",
+  "description_md": "O **M&A**, sigla em inglês para fusões e aquisições, deixou de ser exclusividade de grandes corporações. Para pequenas e médias empresas, comprar, vender ou se unir a outro negócio pode encurtar anos de crescimento orgânico, desde que a operação seja bem planejada. Este e-book, de Rafael Cocolichio e Vitor Rosa, da Vispe Capital, explica o jogo das grandes empresas na linguagem de quem toca uma PME.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Fundamentos e estratégia de M&A:** por que velocidade e impacto estratégico fazem a diferença.\r\n- **Motivações de compradores e vendedores:** sinergias, expansão, tecnologia e diversificação de um lado; liquidez, sucessão, reestruturação e timing de mercado do outro.\r\n- **Etapas da operação:** estratégia, preparação, teaser, NDA e CIM, ofertas não vinculantes, due diligence, signing, closing e integração.\r\n- **Estruturas jurídicas:** aquisição, fusão, incorporação, cisão, drop down e UPI, além de transações primárias, secundárias e mistas.\r\n- **Valuation e formação de preço:** fluxo de caixa descontado, WACC, múltiplos e transações precedentes.\r\n- **Contratos e cláusulas-chave:** SPA, declarações e garantias, escrow, condições precedentes, tag along, drag along, earn-out e MAC.\r\n- **O papel do assessor financeiro e os riscos da operação:** tributários, regulatórios, contratuais, de integração e de due diligence.\r\n\r\n## Para quem é\r\n\r\n- Empresários que pensam em vender, comprar ou se fundir com outra empresa.\r\n- Sócios de empresas familiares planejando a sucessão.\r\n- Gestores que querem entender a linguagem de investidores e assessores.\r\n\r\n## Como usar\r\n\r\nLeia os capítulos na ordem para entender o processo completo e volte aos capítulos de estruturas e contratos quando estiver diante de uma proposta real.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/jogo-de-gente-grande-810712dd.webp",
+  "cover_image_alt": "Capa do e-book Jogo de Gente Grande",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "M&A para PMEs: E-book Jogo de Gente Grande",
+  "meta_description": "E-book gratuito sobre M&A para PMEs: motivações, etapas, estruturas jurídicas, valuation, cláusulas do contrato e os riscos de uma fusão ou aquisição.",
+  "faq": [
+   {
+    "answer": "Sim. O e-book mostra que o M&A deixou de ser exclusividade de grandes corporações e pode levar PMEs a ganhar escala, entrar em novos mercados e aumentar o valor de mercado, desde que a operação tenha planejamento e execução rigorosos.",
+    "question": "Pequenas e médias empresas podem fazer M&A?"
+   },
+   {
+    "answer": "Definição da estratégia, preparação da empresa, materiais da operação (teaser, NDA e CIM), ofertas não vinculantes, due diligence, assinatura e fechamento do contrato e, por fim, a integração pós-negócio.",
+    "question": "Quais são as etapas de uma operação de M&A?"
+   },
+   {
+    "answer": "Na primária, o dinheiro entra no caixa da empresa, geralmente para financiar crescimento. Na secundária, vai direto para os sócios que vendem sua participação. A mista combina as duas.",
+    "question": "Qual a diferença entre transação primária, secundária e mista?"
+   },
+   {
+    "answer": "É um mecanismo em que parte do preço fica condicionada ao desempenho futuro da empresa vendida. Ajuda a aproximar as expectativas de comprador e vendedor, desde que metas, prazos e critérios estejam claros no contrato.",
+    "question": "O que é earn-out?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 3,
+  "published_at": "2026-10-16T14:37:55.567+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "Yes. The e-book shows that M&A is no longer reserved for large corporations and can help smaller companies gain scale, enter new markets and increase their market value, as long as the deal is rigorously planned and executed.",
+     "question": "Can small and mid-sized companies do M&A?"
+    },
+    {
+     "answer": "Defining the strategy, preparing the company, the deal materials (teaser, NDA and CIM), non-binding offers, due diligence, signing and closing the contract, and finally post-deal integration.",
+     "question": "What are the steps of an M&A deal?"
+    },
+    {
+     "answer": "In a primary transaction, the money goes into the company's cash, usually to fund growth. In a secondary one, it goes directly to the partners selling their stake. A mixed transaction combines both.",
+     "question": "What is the difference between primary, secondary and mixed transactions?"
+    },
+    {
+     "answer": "It is a mechanism in which part of the price depends on the future performance of the company being sold. It helps bring buyer and seller expectations closer, as long as targets, deadlines and criteria are clear in the contract.",
+     "question": "What is an earn-out?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "The Big Leagues",
+   "tagline": "How small and mid-sized companies can multiply value with M&A: strategy, steps, structures, valuation, contracts and risks.",
+   "coverAlt": "Cover of the e-book The Big Leagues",
+   "coverUrl": "/media/demo/material-images/covers/jogo-de-gente-grande-ea1a724d.webp",
+   "headline": "The Big Leagues: how small and mid-sized companies can multiply value through mergers and acquisitions",
+   "metaTitle": "M&A for SMEs: The Big Leagues E-book",
+   "descriptionMd": "**M&A**, mergers and acquisitions, is no longer reserved for large corporations. For small and mid-sized companies, buying, selling or merging with another business can cut years off organic growth, as long as the deal is well planned. This e-book, by Rafael Cocolichio and Vitor Rosa of Vispe Capital, explains the big companies' game in the language of people who run a small or mid-sized business.\n\n## What's inside\n\n- **M&A fundamentals and strategy:** why speed and strategic impact make the difference.\n- **Buyer and seller motivations:** synergies, expansion, technology and diversification on one side; liquidity, succession, restructuring and market timing on the other.\n- **The steps of a deal:** strategy, preparation, teaser, NDA and CIM, non-binding offers, due diligence, signing, closing and integration.\n- **Legal structures:** acquisition, merger, incorporation, spin-off, drop down and the Brazilian isolated production unit (UPI), plus primary, secondary and mixed transactions.\n- **Valuation and pricing:** discounted cash flow, WACC, multiples and precedent transactions.\n- **Contracts and key clauses:** SPA, representations and warranties, escrow, conditions precedent, tag-along, drag-along, earn-out and MAC.\n- **The role of the financial advisor and the deal's risks:** tax, regulatory, contractual, integration and due diligence risks.\n\n## Who it's for\n\n- Business owners considering selling, buying or merging with another company.\n- Partners in family businesses planning succession.\n- Managers who want to understand the language of investors and advisors.\n\n## How to use it\n\nRead the chapters in order to understand the full process, and come back to the chapters on structures and contracts when you are facing a real offer.",
+   "metaDescription": "Free e-book on M&A for small and mid-sized companies: motivations, steps, legal structures, valuation, contract clauses and the risks of a deal."
+  },
+  "created_at": "2026-10-16T14:37:55.567+00:00",
+  "updated_at": "2026-10-16T14:37:55.567+00:00"
+ },
+ {
+  "id": "a440a3a5-6a7b-4b6a-a384-ce4b973a8aec",
+  "slug": "caixa-preta-do-equity",
+  "type": "Guia",
+  "format": "guia",
+  "title": "A Caixa Preta do Equity",
+  "tagline": "Os três pilares que definem quanto sua empresa vale e um plano de ação para aumentar o seu equity.",
+  "headline": "A caixa preta do equity: crescimento, margem e risco, os pilares que definem o valor da sua empresa",
+  "description_md": "Sua empresa tem um valor, e ele é medido pelo **equity**: quanto vale a sua participação no negócio. O que move esse número costuma ficar guardado a sete chaves por grandes empresas e investidores. Este guia, escrito por Pablo Constantino, sócio-fundador da Vispe Capital, abre essa caixa preta e mostra como alavancar o equity a partir de três pilares: **crescimento, margem e risco**.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Os três pilares do equity:** escala de negócios, eficiência financeira e fatores de risco.\r\n- **Cases práticos:** as estratégias de crescimento da Amazon e a eficiência financeira do Walmart.\r\n- **Estratégias de risco:** diversificação, gestão financeira profissional e governança corporativa.\r\n- **A caixa preta detalhada:** LTV, recompra, diversificação de receita, recorrência, esteira de produtos, CAGR, TAM e growth equity no crescimento; EBITDA, lucro líquido, COGS, SG&A, geração de caixa, ROIC e EGPI na margem; e planejamento estratégico e financeiro, governança, compliance e moat no risco.\r\n- **Meta de equity:** como definir quanto sua empresa deve valer daqui a alguns anos e fazer o caminho inverso.\r\n- **Plano de ação em três etapas:** autoavaliação inicial, definição de metas e plano por indicador.\r\n\r\n## Para quem é\r\n\r\n- Empresários que querem entender o que realmente aumenta o valor da empresa.\r\n- Sócios que pensam em M&A, captação ou sucessão no médio prazo.\r\n\r\n## Como usar\r\n\r\nComece pela autoavaliação dos indicadores, defina uma meta para cada um e transforme as metas em ações com responsável, data de início e status.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/caixa-preta-do-equity-0bd87e84.webp",
+  "cover_image_alt": "Capa do e-book A Caixa Preta do Equity",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "A Caixa Preta do Equity: Guia Gratuito",
+  "meta_description": "Baixe grátis o guia da Vispe sobre equity: como crescimento, margem e risco definem o valor da empresa, com cases e um plano de ação por indicador.",
+  "faq": [
+   {
+    "answer": "É o valor da participação dos sócios em uma empresa. Em resumo, é quanto vale a sua parte no negócio, um número que pode crescer com estratégia de crescimento, eficiência financeira e controle de riscos.",
+    "question": "O que é equity?"
+   },
+   {
+    "answer": "Crescimento, que é a capacidade de expandir receitas e operações; margem, a eficiência em transformar receita em lucro; e risco, o nível de incerteza financeira e operacional. Trabalhar os três ao mesmo tempo é o que eleva o valor da empresa.",
+    "question": "Quais são os três pilares do equity?"
+   },
+   {
+    "answer": "LTV, CAGR, TAM e recorrência no crescimento; EBITDA, lucro líquido, COGS, SG&A, geração de caixa, ROIC e EGPI na margem; além de práticas de governança, compliance e planejamento para reduzir riscos.",
+    "question": "Quais indicadores o guia aborda?"
+   },
+   {
+    "answer": "Em três etapas: uma autoavaliação com o resultado atual de cada indicador, a definição de metas quantitativas com prazo e um plano com ação específica, responsável, data de início e status para cada indicador.",
+    "question": "Como funciona o plano de ação do guia?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 6,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is the value of the partners' stake in a company. In short, it is what your share of the business is worth, a number that can grow through a growth strategy, financial efficiency and risk control.",
+     "question": "What is equity?"
+    },
+    {
+     "answer": "Growth, the ability to expand revenue and operations; margin, the efficiency in turning revenue into profit; and risk, the level of financial and operational uncertainty. Working on all three at once is what raises a company's value.",
+     "question": "What are the three pillars of equity?"
+    },
+    {
+     "answer": "LTV, CAGR, TAM and recurring revenue on the growth side; EBITDA, net income, COGS, SG&A, cash generation, ROIC and EGPI on the margin side; plus governance, compliance and planning practices to reduce risk.",
+     "question": "Which metrics does the guide cover?"
+    },
+    {
+     "answer": "In three steps: a self-assessment with the current result for each metric, quantitative targets with deadlines and a plan with a specific action, owner, start date and status for each metric.",
+     "question": "How does the guide's action plan work?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "The Equity Black Box",
+   "tagline": "The three pillars that define what your company is worth, and an action plan to grow your equity.",
+   "coverAlt": "Cover of the e-book The Equity Black Box",
+   "coverUrl": "/media/demo/material-images/covers/caixa-preta-do-equity-ef9134f3.webp",
+   "headline": "The equity black box: growth, margin and risk, the pillars that define your company's value",
+   "metaTitle": "The Equity Black Box: Free Guide",
+   "descriptionMd": "Your company has a value, and it is measured by **equity**: what your stake in the business is worth. What drives that number is usually kept under lock and key by large companies and investors. This guide, written by Pablo Constantino, founding partner of Vispe Capital, opens that black box and shows how to grow equity through three pillars: **growth, margin and risk**.\n\n## What's inside\n\n- **The three pillars of equity:** business scale, financial efficiency and risk factors.\n- **Real-world cases:** Amazon's growth strategies and Walmart's financial efficiency.\n- **Risk strategies:** diversification, professional financial management and corporate governance.\n- **The black box in detail:** LTV, repeat purchases, revenue diversification, recurring revenue, product ladder, CAGR, TAM and growth equity on the growth side; EBITDA, net income, COGS, SG&A, cash generation, ROIC and EGPI on the margin side; and strategic and financial planning, governance, compliance and moat on the risk side.\n- **An equity target:** how to define what your company should be worth a few years from now and work backwards.\n- **A three-step action plan:** initial self-assessment, goal setting and a plan for each metric.\n\n## Who it's for\n\n- Business owners who want to understand what really increases a company's value.\n- Partners considering M&A, fundraising or succession in the medium term.\n\n## How to use it\n\nStart with the self-assessment of each metric, set a target for each one and turn the targets into actions with an owner, a start date and a status.",
+   "metaDescription": "Download Vispe's free guide on equity: how growth, margin and risk define your company's value, with real-world cases and an action plan for each metric."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "421ef171-3d21-48c2-8ac6-557bec2a96d6",
+  "slug": "valuation-propositivo",
+  "type": "Checklist",
+  "format": "checklist",
+  "title": "Checklist de Valuation Propositivo",
+  "tagline": "17 ações práticas para organizar a empresa e aumentar o valuation antes de negociar.",
+  "headline": "Checklist de valuation propositivo: o que fazer agora para sua empresa valer mais na negociação",
+  "description_md": "O **valuation** da sua empresa não se decide na mesa de negociação: ele é construído antes, com finanças organizadas, riscos sob controle e uma boa história para contar. Este checklist reúne as ações propositivas para estruturar a operação e maximizar o valor do negócio, cada uma com uma orientação prática de como começar.\r\n\r\n## O que você vai encontrar\r\n\r\n1. **Organize suas finanças e documentos:** demonstrativos gerados pelo ERP, documentação fiscal em ordem e rotina mensal de fechamento com o contador.\r\n2. **Conheça seu mercado e os múltiplos praticados:** benchmarks do setor e múltiplos como EV/EBITDA de negócios comparáveis.\r\n3. **Demonstre crescimento e previsibilidade:** histórico de vendas documentado, plano de negócios definido e um modelo que ganhe escala.\r\n4. **Reduza riscos e dívidas:** regularização fiscal e trabalhista, faturamento formalizado e reestruturação de dívidas.\r\n5. **Valorize ativos intangíveis (moat):** fidelização de clientes, fortalecimento da marca e processos documentados.\r\n6. **Prepare um pitch:** apresentação de até 10 slides, big numbers e projeções em três cenários.\r\n\r\n## Para quem é\r\n\r\n- Empresários que pensam em vender a empresa, captar investimento ou receber um sócio.\r\n- Gestores que querem aumentar o valor do negócio mesmo sem uma transação à vista.\r\n\r\n## Como usar\r\n\r\nMarque o que já está pronto e transforme cada item pendente em uma tarefa com prazo. Comece pelas finanças e documentos, que sustentam todos os outros blocos, e revise o checklist periodicamente até a empresa estar pronta para negociar.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/valuation-propositivo-c501f3a9.webp",
+  "cover_image_alt": "Capa do Checklist de Valuation Propositivo",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Checklist de Valuation para PMEs Grátis",
+  "meta_description": "Baixe grátis o checklist de valuation propositivo: 17 ações para organizar as finanças, reduzir riscos, valorizar intangíveis e preparar o pitch da empresa.",
+  "faq": [
+   {
+    "answer": "É olhar para o valuation de forma ativa: em vez de apenas calcular quanto a empresa vale, agir antes sobre os fatores que aumentam esse valor, como finanças organizadas, previsibilidade de crescimento, riscos reduzidos e diferenciais bem documentados.",
+    "question": "O que é valuation propositivo?"
+   },
+   {
+    "answer": "São 17 ações divididas em seis blocos: finanças e documentos, mercado e múltiplos, crescimento e previsibilidade, riscos e dívidas, ativos intangíveis e pitch.",
+    "question": "Quantas ações o checklist traz?"
+   },
+   {
+    "answer": "O checklist sugere usar um ERP, como Conta Azul ou Omie, para gerar DRE, balanço e fluxo de caixa automaticamente. O essencial é ter demonstrativos confiáveis e atualizados todo mês.",
+    "question": "Preciso de um ERP para seguir o checklist?"
+   },
+   {
+    "answer": "São referências de mercado que relacionam o valor de uma empresa a um indicador dela. O EV/EBITDA divide o valor da empresa pelo EBITDA; comparar esse múltiplo com negócios parecidos ajuda a entender quanto o mercado paga no seu setor.",
+    "question": "O que são múltiplos como EV/EBITDA?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 7,
+  "published_at": "2026-10-16T15:08:16.373+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It means approaching valuation actively: instead of only calculating what the company is worth, you act in advance on the factors that raise that value, such as organized finances, predictable growth, lower risk and well-documented competitive advantages.",
+     "question": "What is proactive valuation?"
+    },
+    {
+     "answer": "17 actions split into six blocks: finances and documents, market and multiples, growth and predictability, risk and debt, intangible assets, and the pitch.",
+     "question": "How many actions does the checklist include?"
+    },
+    {
+     "answer": "The checklist suggests using an ERP, such as the Brazilian systems Conta Azul or Omie, to generate the income statement, balance sheet and cash flow automatically. What matters most is having reliable financial statements updated every month.",
+     "question": "Do I need an ERP to follow the checklist?"
+    },
+    {
+     "answer": "They are market references that relate a company's value to one of its metrics. EV/EBITDA divides enterprise value by EBITDA; comparing that multiple with similar businesses shows how much the market pays in your industry.",
+     "question": "What are multiples such as EV/EBITDA?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the checklist itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Proactive Valuation Checklist",
+   "tagline": "17 practical actions to get your company in order and raise its valuation before you negotiate.",
+   "coverAlt": "Cover of the Proactive Valuation Checklist",
+   "coverUrl": "/media/demo/material-images/covers/valuation-propositivo-2f3ce2b4.webp",
+   "headline": "Proactive valuation checklist: what to do now so your company is worth more at the negotiating table",
+   "metaTitle": "Free Valuation Checklist for SMEs",
+   "descriptionMd": "Your company's **valuation** isn't decided at the negotiating table: it is built beforehand, with organized finances, risks under control and a good story to tell. This checklist brings together the proactive actions to structure the business and maximize its value, each with practical guidance on how to get started.\n\n## What's inside\n\n1. **Organize your finances and documents:** financial statements generated by your ERP, tax documentation in order and a monthly closing routine with your accountant.\n2. **Know your market and its multiples:** industry benchmarks and multiples such as EV/EBITDA for comparable businesses.\n3. **Show growth and predictability:** documented sales history, a defined business plan and a model that can scale.\n4. **Reduce risk and debt:** tax and labor compliance, formalized revenue and debt restructuring.\n5. **Strengthen intangible assets (moat):** customer loyalty, a stronger brand and documented processes.\n6. **Prepare a pitch:** a presentation of up to 10 slides, big numbers and projections in three scenarios.\n\n## Who it's for\n\n- Business owners considering selling the company, raising investment or bringing in a partner.\n- Managers who want to increase the company's value even without a transaction in sight.\n\n## How to use it\n\nCheck off what is already done and turn each pending item into a task with a deadline. Start with finances and documents, which support every other block, and review the checklist regularly until the company is ready to negotiate.",
+   "metaDescription": "Download the free proactive valuation checklist: 17 actions to organize your finances, reduce risk, strengthen intangibles and prepare your company's pitch."
+  },
+  "created_at": "2026-10-16T15:08:16.373+00:00",
+  "updated_at": "2026-10-16T15:08:16.373+00:00"
+ },
+ {
+  "id": "9d62588f-9213-4ce0-b2d7-4aa0d962806a",
+  "slug": "planilha-centros-custo",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Planilha de Centros de Custo",
+  "tagline": "Monitore receitas, despesas e a margem de contribuição de cada projeto, serviço ou unidade de negócio com esta planilha em Excel gratuita.",
+  "headline": "Planilha de Centros de Custo: controle a rentabilidade por projeto e unidade",
+  "description_md": "A **planilha de centros de custo** permite que gestores e profissionais financeiros analisem a rentabilidade individual de projetos, serviços, canais ou unidades de negócio. Diferente de uma demonstração contábil unificada, o modelo viabiliza o acompanhamento segmentado de entradas e saídas para evidenciar quais operações sustentam o resultado da empresa.\n\nCom suporte a rateios e cálculo automático de **margem de contribuição**, o material estrutura as informações financeiras em um painel visual prático, permitindo identificar gargalos operacionais e oportunidades de otimização de recursos.\n\n## O que você vai encontrar\n\nO arquivo em Excel é composto por quatro abas integradas:\n\n- **Introdução:** orientações práticas de preenchimento, diretrizes de classificação financeira e instruções para personalizar o arquivo.\n- **Cadastros:** parametrização de centros de custo (como projetos, unidades físicas e serviços), categorias financeiras (receita, custo direto e custo indireto) e critérios de rateio (faturamento, mão de obra ou área ocupada).\n- **Lançamento de custos:** tabela de apontamentos diários com campos para data, descrição, categoria, centro de custo associado e valor financeiro.\n- **Dashboard DRE segmentado:** painel consolidado que calcula automaticamente receitas totais, custos totais e a margem de contribuição por segmento cadastrado.\n\n## Para quem é\n\n- **Empresários e diretores de PMEs** que possuem múltiplas unidades ou linhas de serviço e precisam identificar a rentabilidade de cada frente.\n- **Gestores financeiros e de controladoria** que buscam estruturar a DRE por centro de resultado sem depender de planilhas complexas criadas do zero.\n- **Líderes operacionais e de projetos** que demandam controle orçamentário específico por contrato ou entrega.\n\n## Como usar\n\n1. **Configure os cadastros:** defina seus centros de custo, categorias e os critérios de rateio adotados pela operação.\n2. **Lance as movimentações:** registre receitas, custos diretos e indiretos, associando cada linha ao respectivo centro.\n3. **Analise o dashboard:** acompanhe a margem de contribuição de cada área para direcionar cortes de custos, precificação e alocação de equipe.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/planilha-centros-custo-41015b2c.webp",
+  "cover_image_alt": "Capa: Centro de Custo",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Planilha de centros de custo gratuita em Excel",
+  "meta_description": "Baixe a planilha de centros de custo gratuita para apurar receitas, custos diretos e margem de contribuição por projeto ou unidade. Download grátis.",
+  "faq": [
+   {
+    "answer": "O material é um modelo em Excel composto por quatro abas integradas para gerenciar finanças. Ele inclui instruções de uso, áreas de cadastros, uma tabela de lançamentos e um dashboard de DRE segmentado.",
+    "question": "O que esta planilha de centros de custo oferece?"
+   },
+   {
+    "answer": "A planilha foi desenvolvida para empresários, diretores de PMEs, gestores financeiros e líderes operacionais. Ela atende negócios que possuem múltiplas unidades, projetos ou serviços e precisam acompanhar a rentabilidade individual de cada frente.",
+    "question": "Para quem este modelo financeiro é indicado?"
+   },
+   {
+    "answer": "Primeiramente, você deve configurar os cadastros de centros de custo e categorias. Em seguida, registre as movimentações diárias de receitas e custos e utilize o dashboard automático para analisar a margem de contribuição de cada área.",
+    "question": "Como devo utilizar a planilha no dia a dia da empresa?"
+   },
+   {
+    "answer": "A gestão segmentada permite ir além da DRE tradicional unificada. O arquivo apura automaticamente os resultados e calcula a margem de contribuição de forma independente para cada projeto, serviço ou unidade de negócio.",
+    "question": "Como funciona a análise por centros de custo neste modelo?"
+   },
+   {
+    "answer": "O acesso à planilha é totalmente gratuito e o arquivo é enviado diretamente para o seu e-mail logo após a conclusão do cadastro. Depois de receber, basta fazer uma cópia da planilha para começar a editar com os dados da sua empresa.",
+    "question": "Como recebo o arquivo após preencher o formulário?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 19,
+  "published_at": "2026-10-16T17:57:46.437+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "The material is an Excel template consisting of four integrated tabs for managing finances. It includes instructions for use, registration areas, an entry table, and a segmented income statement dashboard.",
+     "question": "What does this cost center spreadsheet offer?"
+    },
+    {
+     "answer": "The spreadsheet was developed for entrepreneurs, SME directors, financial managers, and operational leaders. It serves businesses that have multiple units, projects, or services and need to track the individual profitability of each front.",
+     "question": "Who is this financial model intended for?"
+    },
+    {
+     "answer": "First, you should configure the cost center and category registrations. Then, record daily revenue and cost transactions and use the automatic dashboard to analyze each area's contribution margin.",
+     "question": "How should I use the spreadsheet in the company's daily routine?"
+    },
+    {
+     "answer": "Segmented management allows you to go beyond the traditional unified income statement. The file automatically calculates results and determines the contribution margin independently for each project, service, or business unit.",
+     "question": "How does cost center analysis work in this model?"
+    },
+    {
+     "answer": "Access to the spreadsheet is completely free, and the file is sent directly to your email right after completing the registration. Once you receive it, simply make a copy of the spreadsheet to start editing with your company's data.",
+     "question": "How do I receive the file after filling out the form?"
+    }
+   ],
+   "title": "Cost Center Spreadsheet",
+   "tagline": "Monitor revenue, expenses, and the contribution margin of each project, service, or business unit with this free Excel spreadsheet.",
+   "coverAlt": "Cover: Cost Center",
+   "coverUrl": "/media/demo/material-images/covers/planilha-centros-custo-61916837.webp",
+   "headline": "Cost Center Spreadsheet: Control Profitability by Project and Unit",
+   "metaTitle": "Free Cost Center Spreadsheet in Excel",
+   "descriptionMd": "The **cost center spreadsheet** allows managers and finance professionals to analyze the individual profitability of projects, services, channels, or business units. Unlike a unified accounting statement, this model enables segmented tracking of inflows and outflows to highlight which operations drive the company's bottom line.\n\nWith support for cost allocations and automatic calculation of **contribution margin**, the tool structures financial data into a practical visual dashboard, allowing you to identify operational bottlenecks and opportunities for resource optimization.\n\n## What you will find\n\nThe Excel file consists of four integrated tabs:\n\n- **Introduction:** practical filling guidelines, financial classification rules, and instructions to customize the file.\n- **Settings:** configuration of cost centers (such as projects, physical units, and services), financial categories (revenue, direct cost, and indirect cost), and allocation criteria (revenue, labor, or occupied area).\n- **Cost Entries:** daily transaction table with fields for date, description, category, associated cost center, and financial amount.\n- **Segmented Income Statement Dashboard:** consolidated dashboard that automatically calculates total revenues, total costs, and the contribution margin for each registered segment.\n\n## Who it is for\n\n- **SME business owners and executives** who run multiple units or service lines and need to identify the profitability of each front.\n- **Finance and controllership managers** seeking to structure the income statement by profit/cost center without relying on complex spreadsheets built from scratch.\n- **Operations and project leaders** requiring specific budget control per contract or delivery.\n\n## How to use it\n\n1. **Configure the settings:** define your cost centers, categories, and the allocation criteria adopted by the operation.\n2. **Log transactions:** record revenues, direct, and indirect costs, assigning each entry to its respective center.\n3. **Analyze the dashboard:** track the contribution margin of each area to guide cost cuts, pricing, and team allocation.",
+   "metaDescription": "Download the free cost center spreadsheet to track revenue, direct costs, and contribution margin by project or unit. Free download."
+  },
+  "created_at": "2026-10-16T17:57:46.437+00:00",
+  "updated_at": "2026-10-16T17:57:46.437+00:00"
+ },
+ {
+  "id": "30682e3f-dce1-4a26-9141-df230d6170f8",
+  "slug": "dre-caixa",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Demonstrativo de Resultados do Exercício (DRE)",
+  "tagline": "Execute a análise dos dados agora!",
+  "headline": "Descubra para onde seu dinheiro realmente vai com a Planilha Prática de DRE CAIXA",
+  "description_md": "Vender muito no papel não paga as contas do fim do mês. O segredo de uma empresa saudável é controlar a entrada e saída efetiva de dinheiro no momento exato em que ocorrem. A DRE CAIXA organiza suas finanças pelo Princípio de Caixa, revelando a sobra real e eliminando o sangramento financeiro oculto.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Estrutura Pronta pelo Princípio de Caixa**: Acompanhe o dinheiro real que entrou e saiu mês a mês\r\n- **Totalizadores Automatizados**: Fórmulas pré-configuradas para Receita Líquida, Lucro Bruto, Margem de Contribuição e EBITDA\r\n- **Separação Rígida de Gastos**: Classificação transparente entre Custos Diretos, Despesas de Vendas/Marketing e G&A\r\n- **Ajustes de CAPEX & Passivos**: Visão clara de amortização de empréstimos, dividendos e investimentos patrimoniais\r\n- **Indicadores de Saúde Financeira**: Cálculo instantâneo da Margem de Caixa Operacional e Caixa Final\r\n\r\n## Desenhada para uso diário e tomada de decisão rápida, sem complicações\r\n\r\nO modelo é 100% editável e personalizável para a realidade do seu negócio. Basta renomear as linhas de acordo com suas receitas e despesas, preencher os lançamentos mensais e deixar que os totalizadores automáticos façam o cálculo das suas margens em tempo real.\r\n\r\n- **Receita Líquida Real**: Frequência: Mensal · Prioridade: Alta · Objetivo na planilha: Entradas operacionais deduzidas de impostos diretos e descontos\r\n- **Margem de Contribuição**: Frequência: Mensal · Prioridade: Alta · Objetivo na planilha: Mede quanto sobrou para cobrir a estrutura fixa após custos e vendas\r\n- **EBITDA Operacional**: Frequência: Mensal · Prioridade: Alta · Objetivo na planilha: Mede a capacidade de geração de caixa das operações principais\r\n- **Fluxo de Caixa Operacional**: Frequência: Semanal / Mensal · Prioridade: Crítica · Objetivo na planilha: Resultado após despesas financeiras, CAPEX e dívidas\r\n- **Caixa Final & Margem Final**: Frequência: Semanal / Mensal · Prioridade: Crítica · Objetivo na planilha: Saldo líquido real disponível para investimento ou distribuição",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/dre-caixa-b42010a8.webp",
+  "cover_image_alt": "Capa: Demonstrativo de Resultados do Exercício (DRE)",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Planilha de DRE Caixa Gratuita",
+  "meta_description": "Baixe grátis a planilha de DRE pelo regime de caixa: margens, EBITDA, CAPEX e caixa final calculados automaticamente para ver a sobra real do mês.",
+  "faq": [
+   {
+    "answer": "A DRE Contábil funciona por regime de competência (data em que a venda foi realizada ou a nota emitida). A DRE CAIXA opera por regime de caixa, considerando estritamente o dinheiro que efetivamente entrou na conta ou foi pago no mês, refletindo a sobra real da tesouraria.",
+    "question": "Qual a diferença entre DRE Contábil e DRE CAIXA?"
+   },
+   {
+    "answer": "Não. A planilha conta com explicações passo a passo em cada linha, estrutura visual clara e fórmulas pré-programadas. Você só precisa preencher os dados do seu negócio e adaptar as categorias.",
+    "question": "Preciso ter conhecimentos avançados de Excel para usar a planilha?"
+   },
+   {
+    "answer": "Sim. O modelo é versátil e atende empresas de Serviços, Comércio, E-commerce, Tecnologia e Pequenas Indústrias. Como o plano de contas é customizável, você adapta os nomes à sua realidade.",
+    "question": "A planilha serve para o meu tipo de empresa?"
+   },
+   {
+    "answer": "Sim, 100% gratuito. A Vispe Capital disponibiliza este modelo pré-programado em Excel para apoiar empreendedores na estruturação de uma controladoria profissional e previsível.",
+    "question": "O material é realmente gratuito? Terei que pagar algo depois?"
+   },
+   {
+    "answer": "Atuamos na reestruturação de controladoria, parametrização de ERPs, planejamento orçamentário e gestão de CFO as a Service para PMEs que desejam aumentar a lucratividade e o valuation do negócio.",
+    "question": "Como a Vispe Capital pode ajudar minha empresa além do modelo DRE?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 4,
+  "published_at": "2026-10-15T16:29:50.211177+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "The accounting income statement works on an accrual basis (the date the sale was made or the invoice issued). The cash-basis income statement only considers the money that actually came into the account or was paid out in the month, reflecting the real treasury balance.",
+     "question": "What is the difference between an accounting income statement and a cash-basis one?"
+    },
+    {
+     "answer": "No. The spreadsheet includes step-by-step explanations on each line, a clear visual structure and pre-built formulas. You only need to fill in your business data and adapt the categories.",
+     "question": "Do I need advanced Excel skills to use the spreadsheet?"
+    },
+    {
+     "answer": "Yes. The template is versatile and works for services, retail, e-commerce, technology and small manufacturers. Since the chart of accounts is customizable, you adapt the names to your reality.",
+     "question": "Does the spreadsheet work for my type of company?"
+    },
+    {
+     "answer": "We work on controlling restructuring, ERP setup, budget planning and CFO as a Service for small and mid-sized companies that want to increase profitability and the value of the business.",
+     "question": "How can Vispe Capital help my company beyond the template?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the spreadsheet itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Cash-Basis Income Statement (DRE)",
+   "tagline": "Run your analysis now!",
+   "coverAlt": "Cover: Cash-Basis Income Statement (DRE)",
+   "coverUrl": "/media/demo/material-images/covers/dre-caixa-950b9bc6.webp",
+   "headline": "Find out where your money really goes with the practical Cash-Basis Income Statement spreadsheet",
+   "metaTitle": "Free Cash-Basis Income Statement Sheet",
+   "descriptionMd": "Selling a lot on paper doesn't pay the bills at the end of the month. The secret of a healthy company is tracking money as it actually comes in and goes out, at the exact moment it happens. The Cash-Basis Income Statement organizes your finances on a cash basis, revealing what is really left over and stopping hidden financial bleeding.\n\n## What's inside\n\n- **A ready-made cash-basis structure**: track the real money that came in and went out month by month\n- **Automated totals**: pre-built formulas for net revenue, gross profit, contribution margin and EBITDA\n- **Strict separation of spending**: clear classification between direct costs, sales and marketing expenses and G&A\n- **CAPEX & liability adjustments**: a clear view of loan repayments, dividends and capital investments\n- **Financial health indicators**: instant calculation of operating cash margin and closing cash\n\n## Built for daily use and quick decisions, without complications\n\nThe template is 100% editable and customizable to your business. Just rename the lines to match your revenue and expenses, fill in the monthly entries and let the automatic totals calculate your margins in real time.\n\n- **Real net revenue**: Frequency: Monthly · Priority: High · Purpose: operating inflows net of direct taxes and discounts\n- **Contribution margin**: Frequency: Monthly · Priority: High · Purpose: measures what is left to cover the fixed structure after costs and selling expenses\n- **Operating EBITDA**: Frequency: Monthly · Priority: High · Purpose: measures the cash-generating capacity of the core operations\n- **Operating cash flow**: Frequency: Weekly / Monthly · Priority: Critical · Purpose: result after financial expenses, CAPEX and debt\n- **Closing cash & final margin**: Frequency: Weekly / Monthly · Priority: Critical · Purpose: the real net balance available for investment or distribution",
+   "metaDescription": "Download the free cash-basis income statement spreadsheet: margins, EBITDA, CAPEX and closing cash calculated automatically to show what is left each month."
+  },
+  "created_at": "2026-10-15T16:29:50.211177+00:00",
+  "updated_at": "2026-10-15T16:29:50.211177+00:00"
+ },
+ {
+  "id": "2818b16e-f9f3-44c8-b7b7-773f9dd4c273",
+  "slug": "50-alavancas-de-lucro",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "Playbook 50 Alavancas de Lucro",
+  "tagline": "50 ações práticas em preço, mix, vendas, custos, estrutura e caixa para aumentar o lucro sem depender só de vender mais.",
+  "headline": "50 alavancas para aumentar o lucro da sua empresa, com a lógica e o passo a passo de cada uma",
+  "description_md": "Lucro tem quatro alavancas, e só quatro: **preço, volume, custo variável e custo fixo**. Preço é a mais rápida e a mais ignorada; cortar custo é a mais óbvia e a que tem limite. Este playbook da Vispe Capital reúne **50 alavancas de lucro**, cada uma com a lógica financeira, exemplos de cálculo e um protocolo de execução.\r\n\r\nO próprio material recomenda não tentar fazer as 50 de uma vez: comece por 5 alavancas dos blocos de preço e mix, que dão resultado em 30 dias sem gastar dinheiro, e depois siga para os próximos blocos.\r\n\r\n## O que você vai encontrar\r\n\r\n- **Bloco 1, Preço:** reajuste linear, medir a perda real de clientes, desconto só com contrapartida, três opções de preço em vez de uma e indexação de contratos.\r\n- **Bloco 2, Mix de clientes e produtos:** margem por produto e por cliente, corte da cauda longa pela curva ABC, redução de SKUs e ticket mínimo.\r\n- **Bloco 3, Vender mais para quem já compra:** upsell de um item só, reativação de inativos, recorrência, indicação sistemática e frequência de compra.\r\n- **Bloco 4, Máquina comercial:** conversão por etapa do funil, meta e comissão sobre margem, tempo de resposta ao lead, proposta padronizada e follow-up até o não.\r\n- **Bloco 5, CMV/CSV:** renegociação dos maiores fornecedores, desconto versus prazo, retrabalho, compras pelo custo total e estoque morto.\r\n- **Bloco 6, Estrutura e despesa fixa:** orçamento base zero, assinaturas, aluguel, terceirização, regime tributário e contratações.\r\n- **Bloco 7, Caixa e capital de giro:** prazo de recebimento, régua de cobrança, prazo com fornecedores, troca de dívida cara e separação entre pessoa física e jurídica.\r\n\r\n## Para quem é\r\n\r\n- Donos e diretores de PMEs que querem aumentar a margem com ações concretas.\r\n- Gestores comerciais e financeiros que precisam decidir o que fazer primeiro.\r\n\r\n## Como usar\r\n\r\n1. Escolha 5 alavancas dos blocos de preço e mix e coloque em prática neste mês.\r\n2. Meça o efeito no resultado e no caixa.\r\n3. Volte ao playbook e avance para os próximos blocos.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/50-alavancas-de-lucro-e49c2c79.webp",
+  "cover_image_alt": "Capa do Playbook 50 Alavancas de Lucro",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "50 Alavancas de Lucro: Playbook Gratuito",
+  "meta_description": "Baixe grátis o playbook com 50 alavancas para aumentar o lucro da empresa: preço, mix, vendas, custos, despesas fixas e caixa, com exemplos e passo a passo.",
+  "faq": [
+   {
+    "answer": "É um e-book prático com 50 ações para aumentar o lucro, organizadas em sete blocos: preço, mix de clientes e produtos, vendas para a base atual, máquina comercial, custo do que se vende, estrutura e despesa fixa, e caixa e capital de giro. Cada alavanca traz a lógica financeira e um protocolo de execução.",
+    "question": "O que é o Playbook 50 Alavancas de Lucro?"
+   },
+   {
+    "answer": "Não. O material recomenda escolher 5 alavancas dos blocos de preço e mix, que dão resultado em 30 dias sem gastar dinheiro, e só depois avançar para os demais blocos.",
+    "question": "Preciso aplicar as 50 alavancas?"
+   },
+   {
+    "answer": "Porque cada real a mais no preço vai direto para o resultado quando volume e custos se mantêm. No exemplo do material, uma empresa que fatura R$ 1 milhão por mês com 10% de margem líquida eleva o lucro de R$ 100 mil para R$ 150 mil com um reajuste de 5%.",
+    "question": "Por que o playbook dá tanto peso ao preço?"
+   },
+   {
+    "answer": "Sim. Os blocos cobrem precificação, área comercial, compras, estrutura e caixa, que existem em qualquer empresa. Alguns itens, como estoque e redução de SKUs, se aplicam mais a comércio e indústria.",
+    "question": "As alavancas servem para empresas de serviços e de comércio?"
+   },
+   {
+    "answer": "O material é gratuito. Preencha o formulário desta página e você recebe o link de download no seu e-mail em poucos minutos. Se não encontrar, confira a caixa de spam ou fale com a Vispe pelo WhatsApp.",
+    "question": "Como recebo o material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 13,
+  "published_at": "2026-10-16T15:10:54.903+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is a practical e-book with 50 actions to increase profit, organized into seven blocks: pricing, customer and product mix, selling to existing customers, the sales machine, cost of what you sell, structure and fixed expenses, and cash and working capital. Each lever includes its financial logic and an execution protocol.",
+     "question": "What is the 50 Profit Levers Playbook?"
+    },
+    {
+     "answer": "No. The material recommends picking 5 levers from the pricing and mix blocks, which deliver results within 30 days without spending money, and only then moving on to the other blocks.",
+     "question": "Do I need to apply all 50 levers?"
+    },
+    {
+     "answer": "Because every extra unit of price goes straight to the bottom line when volume and costs stay the same. In the material's example, a company with R$ 1 million in monthly revenue and a 10% net margin raises profit from R$ 100 thousand to R$ 150 thousand with a 5% price increase.",
+     "question": "Why does the playbook put so much weight on pricing?"
+    },
+    {
+     "answer": "Yes. The blocks cover pricing, sales, purchasing, structure and cash, which exist in any company. Some items, such as inventory and SKU reduction, apply more to retail and manufacturing.",
+     "question": "Do the levers work for service and retail companies?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Playbook: 50 Profit Levers",
+   "tagline": "50 practical actions across pricing, mix, sales, costs, overhead and cash to increase profit without relying only on selling more.",
+   "coverAlt": "Cover of the Playbook: 50 Profit Levers",
+   "coverUrl": "/media/demo/material-images/covers/50-alavancas-de-lucro-098a8dda.webp",
+   "headline": "50 levers to increase your company's profit, with the logic and the step-by-step for each one",
+   "metaTitle": "50 Profit Levers: Free Playbook",
+   "descriptionMd": "Profit has four levers, and only four: **price, volume, variable cost and fixed cost**. Price is the fastest and the most ignored; cutting costs is the most obvious and the one with limits. This Vispe Capital playbook brings together **50 profit levers**, each with its financial logic, calculation examples and an execution protocol.\n\nThe material itself recommends not trying all 50 at once: start with 5 levers from the pricing and mix blocks, which deliver results within 30 days without spending money, then move on to the next blocks.\n\n## What's inside\n\n- **Block 1, Pricing:** across-the-board price increases, measuring real customer loss, discounts only in exchange for something, three price options instead of one and indexed contracts.\n- **Block 2, Customer and product mix:** margin by product and by customer, cutting the long tail with ABC analysis, fewer SKUs and a minimum order value.\n- **Block 3, Selling more to existing customers:** a single-item upsell, reactivating inactive customers, recurring revenue, systematic referrals and purchase frequency.\n- **Block 4, The sales machine:** conversion by funnel stage, targets and commissions based on margin, lead response time, standardized proposals and following up until you get a no.\n- **Block 5, Cost of goods and services sold:** renegotiating the largest suppliers, discount versus payment terms, rework, buying on total cost and dead stock.\n- **Block 6, Structure and fixed expenses:** zero-based budgeting, subscriptions, rent, outsourcing, tax regime and hiring.\n- **Block 7, Cash and working capital:** collection period, automated collection follow-ups, supplier payment terms, swapping expensive debt and keeping personal and business finances apart.\n\n## Who it's for\n\n- Owners and directors of small and mid-sized companies who want to increase margins with concrete actions.\n- Sales and finance managers who need to decide what to do first.\n\n## How to use it\n\n1. Pick 5 levers from the pricing and mix blocks and put them into practice this month.\n2. Measure the effect on profit and cash.\n3. Come back to the playbook and move on to the next blocks.",
+   "metaDescription": "Download the free playbook with 50 levers to increase your company's profit: pricing, mix, sales, costs, overhead and cash, with step-by-step guides."
+  },
+  "created_at": "2026-10-16T15:10:54.903+00:00",
+  "updated_at": "2026-10-16T15:10:54.903+00:00"
+ },
+ {
+  "id": "4fa163b8-4bbb-4dcc-be9a-ec64c029f13a",
+  "slug": "margem-contribuicao-alavancagem-operacional",
+  "type": "E-book",
+  "format": "ebook",
+  "title": "Margem de Contribuição e Alavancagem Operacional",
+  "tagline": "Entenda a real margem de contribuição dos seus produtos e aprenda a mapear custos ocultos para proteger a liquidez da sua empresa.",
+  "headline": "Descubra os custos ocultos da sua operação e blinde a margem de contribuição real",
+  "description_md": "Muitas empresas celebram recordes de vendas enquanto enfrentam crises severas de liquidez. O motivo é que a DRE contábil tradicional costuma esconder despesas variáveis dentro de linhas fixas, distorcendo os números. Para proteger a rentabilidade do negócio, dominar a **margem de contribuição** é o passo definitivo para entender quanto realmente sobra de cada venda para pagar a estrutura fixa e gerar lucro líquido.\n\nEste guia desenvolvido pela Vispe Capital apresenta um roteiro técnico e acionável de controladoria financeira para identificar custos invisíveis, auditar o portfólio de produtos e implementar rotinas que protegem o fluxo de caixa.\n\n## O que você vai encontrar\n\n* **Mapeamento de custos ocultos da venda:** identificação de ralos de margem, como tarifas de split, taxas de antecipação de recebíveis, frete subvencionado, logística reversa, comissões e impactos da reforma tributária (split payment).\n* **Modelo de apuração unitária:** estrutura de cálculo que demonstra a diferença prática entre a margem bruta contábil e a margem de contribuição real por produto.\n* **Matriz de gestão de portfólio:** critérios para categorizar SKUs entre Estrelas de Caixa, Geradores de Oportunidade, Ilusão de Faturamento e Drenos de Caixa.\n* **Protocolo de ajuste em 4 etapas:** passos para corrigir produtos com alto volume e baixa rentabilidade via elasticidade de preços, engenharia de custos, piso mínimo e comissão atrelada à margem.\n* **Checklist e scorecard semanal:** rotina prática de controladoria (segunda a sexta, quinzenal e mensal) e métricas de acompanhamento de margem de segurança e ponto de equilíbrio.\n\n## Para quem é\n\n* Sócios, diretores financeiros e gestores de pequenas e médias empresas que desejam auditar a rentabilidade real do negócio.\n* Líderes de controladoria e finanças que precisam estruturar travas operacionais e alinhar incentivos comerciais à saúde do caixa.\n\n## Como aplicar na sua empresa\n\nUtilize o modelo de auditoria para revisar a precificação de cada linha do catálogo, corrigindo primeiro os itens com alto giro e margem defasada. Em seguida, adote o checklist semanal de controladoria para acompanhar o ponto de equilíbrio e travar vendas abaixo da margem mínima estipulada.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/margem-contribuicao-alavancagem-operacional-a3c03e65.webp",
+  "cover_image_alt": "Capa: Margem de Contribuição",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Margem de Contribuição: Guia Prático de Gestão",
+  "meta_description": "Aprenda a calcular a real margem de contribuição, eliminar ralos de caixa e auditar custos ocultos da venda. Baixe o guia prático gratuitamente!",
+  "faq": [
+   {
+    "answer": "O material apresenta um guia prático de controladoria financeira para identificar e auditar a real margem de contribuição de produtos e serviços. Ele inclui uma matriz detalhada de custos ocultos de venda, um modelo de planilha de contribuição unitária, critérios para classificar itens do portfólio e um protocolo de ajuste em 4 etapas. Além disso, traz um checklist semanal e um scorecard de métricas para monitorar a saúde do caixa.",
+    "question": "O que o e-book sobre Margem de Contribuição e Alavancagem Operacional apresenta?"
+   },
+   {
+    "answer": "Este e-book é indicado para sócios, diretores financeiros, gestores e profissionais de controladoria de pequenas e médias empresas. Ele atende negócios que buscam entender por que o faturamento elevado não está se convertendo em liquidez no caixa. Também é ideal para líderes que precisam corrigir a precificação e estabelecer regras claras de rentabilidade para o setor comercial.",
+    "question": "Para quem este material é indicado?"
+   },
+   {
+    "answer": "São despesas e taxas variáveis associadas a cada transação comercial que frequentemente ficam escondidas como despesas fixas no final do mês. O material lista ralos de margem como taxas de cartão (MDR), antecipação de recebíveis, subvenção de frete, custos com embalagem e handling, devoluções, comissões comerciais e tarifas de marketplaces. O guia também destaca impactos tributários, como ICMS/ST, DIFAL e a retenção em tempo real pelo split payment.",
+    "question": "O que são os custos ocultos de venda abordados no guia?"
+   },
+   {
+    "answer": "A matriz cruza o volume de vendas na curva de giro com o percentual de margem de contribuição para dividir os itens em quatro quadrantes. O portfólio é categorizado em Estrelas de Caixa, Geradores de Oportunidade, Ilusão de Faturamento e Drenos de Caixa. Para cada grupo, o guia define diagnósticos específicos e planos de ação, como direcionar verba de marketing, criar pacotes combinados, reprecificar ou eliminar produtos.",
+    "question": "Como funciona a matriz de classificação de produtos apresentada?"
+   },
+   {
+    "answer": "O material detalha um protocolo em quatro etapas para tratar itens de alto volume e baixa margem de contribuição. As ações incluem realizar testes de sensibilidade e elasticidade de preço, fazer engenharia de custos variáveis junto a fornecedores, estabelecer um piso mínimo de margem travado no ERP e mudar a regra de comissionamento comercial para que seja baseada na margem gerada, e não no faturamento bruto.",
+    "question": "O que fazer com os produtos classificados como Ilusão de Faturamento?"
+   },
+   {
+    "answer": "O material é 100% gratuito e disponibilizado digitalmente. Basta preencher o formulário na página com os seus dados corporativos para receber o link completo de acesso diretamente no seu e-mail.",
+    "question": "Como recebo o acesso ao material?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 17,
+  "published_at": "2026-10-16T15:14:56.305+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It presents a practical financial controlling guide to identify and audit the real contribution margin of products and services. It includes a detailed matrix of hidden sales costs, a unit contribution spreadsheet model, criteria to classify portfolio items and a 4-step adjustment protocol, plus a weekly checklist and a metrics scorecard to monitor cash health.",
+     "question": "What does the Contribution Margin and Operating Leverage e-book cover?"
+    },
+    {
+     "answer": "Partners, finance directors, managers and controlling professionals at small and mid-sized companies. It serves businesses trying to understand why high revenue is not turning into cash, and leaders who need to fix pricing and set clear profitability rules for the sales team.",
+     "question": "Who is this material for?"
+    },
+    {
+     "answer": "They are variable expenses and fees tied to each sale that are often buried as fixed expenses at the end of the month. The material lists margin leaks such as card fees, receivables advances, shipping subsidies, packaging and handling, returns, sales commissions and marketplace fees, as well as tax impacts such as ICMS/ST, DIFAL and real-time withholding under split payment.",
+     "question": "What are the hidden sales costs covered in the guide?"
+    },
+    {
+     "answer": "The matrix crosses sales volume on the turnover curve with the contribution margin percentage to split items into four quadrants: Cash Stars, Opportunity Generators, Revenue Illusions and Cash Drains. For each group, the guide defines a specific diagnosis and action plan, such as directing marketing budget, creating bundles, repricing or discontinuing products.",
+     "question": "How does the product classification matrix work?"
+    },
+    {
+     "answer": "The material details a four-step protocol for high-volume, low-contribution-margin items: run price sensitivity and elasticity tests, engineer variable costs with suppliers, set a minimum margin floor locked in the ERP and change the sales commission rule so it is based on the margin generated rather than gross revenue.",
+     "question": "What should I do with products classified as Revenue Illusions?"
+    },
+    {
+     "answer": "The material is free. Fill out the form on this page and you will receive the download link by email within a few minutes. If you can't find it, check your spam folder or contact Vispe on WhatsApp.",
+     "question": "How do I get the material?"
+    },
+    {
+     "answer": "This page is in English, but the e-book itself is in Brazilian Portuguese.",
+     "question": "Is the material available in English?"
+    }
+   ],
+   "title": "Contribution Margin and Operating Leverage",
+   "tagline": "Understand the real contribution margin of your products and learn to map hidden costs to protect your company's liquidity.",
+   "coverAlt": "Cover: Contribution Margin",
+   "coverUrl": "/media/demo/material-images/covers/margem-contribuicao-alavancagem-operacional-43870db0.webp",
+   "headline": "Uncover the hidden costs in your operation and protect your real contribution margin",
+   "metaTitle": "Contribution Margin: A Practical Guide",
+   "descriptionMd": "Many companies celebrate record sales while facing severe liquidity crises. The reason is that the traditional accounting income statement often hides variable expenses inside fixed lines, distorting the numbers. To protect the business's profitability, mastering **contribution margin** is the definitive step to understanding how much of each sale is really left over to pay for the fixed structure and generate net profit.\n\nThis guide, developed by Vispe Capital, presents a technical, actionable financial controlling roadmap to identify invisible costs, audit the product portfolio and put routines in place that protect cash flow.\n\n## What's inside\n\n* **Mapping the hidden costs of a sale:** identifying margin leaks such as split fees, receivables advance fees, subsidized shipping, reverse logistics, commissions and the impacts of Brazil's tax reform (split payment).\n* **Unit calculation model:** a structure that shows the practical difference between accounting gross margin and the real contribution margin per product.\n* **Portfolio management matrix:** criteria to classify SKUs as Cash Stars, Opportunity Generators, Revenue Illusions and Cash Drains.\n* **A 4-step adjustment protocol:** steps to fix high-volume, low-profitability products through price elasticity, cost engineering, a minimum margin floor and margin-based commissions.\n* **Checklist and weekly scorecard:** a practical controlling routine (Monday to Friday, biweekly and monthly) and metrics to track the margin of safety and the break-even point.\n\n## Who it's for\n\n* Partners, finance directors and managers of small and mid-sized companies who want to audit the business's real profitability.\n* Controlling and finance leaders who need to set operational guardrails and align sales incentives with cash health.\n\n## How to apply it in your company\n\nUse the audit model to review the pricing of each line in your catalog, fixing high-turnover, low-margin items first. Then adopt the weekly controlling checklist to track the break-even point and block sales below the set minimum margin.",
+   "metaDescription": "Learn to calculate your real contribution margin, plug cash leaks and audit the hidden costs of each sale. Download the practical guide for free."
+  },
+  "created_at": "2026-10-16T15:14:56.305+00:00",
+  "updated_at": "2026-10-16T15:14:56.305+00:00"
+ },
+ {
+  "id": "a80cfab1-08d4-438d-a93f-bcfefd840c4c",
+  "slug": "simulador-ciclo-caixa-capital-giro",
+  "type": "Planilha",
+  "format": "planilha",
+  "title": "Simulador de Ciclo de Caixa e Capital de Giro",
+  "tagline": "Calcule seu ciclo de conversão de caixa e descubra quanto capital de giro está imobilizado na operação da sua empresa a partir de prazos médios.",
+  "headline": "Descubra quanto dinheiro está preso na sua operação e otimize o ciclo de caixa",
+  "description_md": "Controlar os prazos da rotina financeira é fundamental para evitar a falta de liquidez. O **simulador de ciclo de caixa** é uma ferramenta prática desenvolvida para calcular o tempo que sua empresa leva entre pagar fornecedores e receber dos clientes, revelando o impacto direto no capital de giro.\n\nA planilha automatizada avalia os prazos médios do seu negócio e mostra visualmente se a operação opera em níveis saudáveis ou de risco para a tesouraria.\n\n## O que você vai encontrar\n\n- **Campos de entrada direcionados**: área intuitiva para preenchimento de **Prazo Médio de Estocagem (PME)**, **Prazo Médio de Recebimento (PMR)** e **Prazo Médio de Pagamento (PMP)** em dias, além do **custo diário da operação** em reais.\n- **Ciclo de Conversão de Caixa (CCC)**: cálculo automático do intervalo exato da operação, com alerta visual por cores (verde, amarelo ou vermelho) para indicar a saúde financeira do indicador.\n- **Dinheiro preso na operação**: cálculo do montante financeiro total que fica imobilizado no fluxo operacional da sua empresa.\n\n## Para quem é\n\n- Sócios e diretores de PMEs que precisam enxergar o gargalo financeiro de estoques e vendas a prazo.\n- Gestores financeiros e analistas de tesouraria que buscam simular cenários de capital de giro.\n- Empreendedores que querem negociar melhores condições comerciais de pagamento ou recebimento com base em dados.\n\n## Como usar a planilha\n\n1. Faça o download e crie uma cópia no seu computador ou Google Drive.\n2. Na aba do simulador, preencha apenas os campos destacados em amarelo claro com os prazos médios e custos diários da sua empresa.\n3. Analise o status do ciclo gerado pelas cores e veja quanto capital pode ser liberado com ajustes nas políticas de estoque, compras e cobrança.",
+  "description_json": null,
+  "cover_image_url": "/media/demo/material-images/covers/simulador-ciclo-caixa-capital-giro-2a08a583.webp",
+  "cover_image_alt": "Capa: Simulador de Ciclo de Caixa",
+  "image_url": null,
+  "file_path": null,
+  "file_name": null,
+  "file_size": null,
+  "file_path_en": null,
+  "file_name_en": null,
+  "file_size_en": null,
+  "meta_title": "Simulador de Ciclo de Caixa Gratuito em Planilha",
+  "meta_description": "Baixe o simulador de ciclo de caixa grátis e descubra quanto capital de giro está preso na operação da sua empresa a partir dos seus prazos médios.",
+  "faq": [
+   {
+    "answer": "É uma planilha automatizada desenvolvida para calcular o tempo do ciclo operacional e mensurar o capital imobilizado na rotina da empresa. A ferramenta avalia seus prazos médios junto ao custo diário da operação para demonstrar o impacto na tesouraria. Ela também conta com alertas visuais coloridos que indicam a saúde financeira do seu ciclo.",
+    "question": "O que é o Simulador de Ciclo de Caixa e Capital de Giro?"
+   },
+   {
+    "answer": "O simulador é totalmente gratuito e enviado diretamente para o seu e-mail após o preenchimento do formulário na página. Ao receber o arquivo, basta fazer o download e salvar uma cópia para começar a editar os dados no seu computador ou Google Drive.",
+    "question": "Como terei acesso à planilha e quanto ela custa?"
+   },
+   {
+    "answer": "Você precisa preencher apenas os campos destacados em amarelo claro no simulador. Devem ser informados o Prazo Médio de Estocagem, o Prazo Médio de Recebimento, o Prazo Médio de Pagamento em dias e o Custo Diário da Operação em reais. Todos os outros indicadores são gerados automaticamente pelo sistema.",
+    "question": "Quais informações eu preciso preencher na planilha?"
+   },
+   {
+    "answer": "Esse indicador revela o valor financeiro exato que fica imobilizado no fluxo operacional do seu negócio. Ele reflete o impacto financeiro gerado pelo intervalo entre pagar fornecedores e receber dos clientes considerando seu custo diário. A visualização desse montante auxilia na revisão de políticas de estoque, compras e cobrança para liberar caixa.",
+    "question": "O que indica o cálculo de dinheiro preso na operação?"
+   },
+   {
+    "answer": "A ferramenta é recomendada para sócios, diretores, gestores financeiros, analistas de tesouraria e empreendedores de PMEs. O material serve para quem busca enxergar gargalos operacionais de liquidez e simular cenários para embasar negociações comerciais.",
+    "question": "Para quem o simulador é recomendado?"
+   }
+  ],
+  "status": "published",
+  "sort_order": 18,
+  "published_at": "2026-10-16T15:15:49.719+00:00",
+  "en": {
+   "faq": [
+    {
+     "answer": "It is an automated spreadsheet designed to calculate the operational cycle length and measure the capital tied up in the company's daily routine. The tool evaluates your average turnover periods alongside the daily operating cost to demonstrate the impact on treasury. It also features color-coded alerts indicating the financial health of your cycle.",
+     "question": "What is the Cash Cycle and Working Capital Simulator?"
+    },
+    {
+     "answer": "The simulator is completely free and sent directly to your email after completing the form on the page. Once you receive the file, simply download it and save a copy to start editing the data on your computer or Google Drive.",
+     "question": "How do I access the spreadsheet and how much does it cost?"
+    },
+    {
+     "answer": "You only need to fill in the fields highlighted in light yellow on the simulator. You must enter Days Sales of Inventory, Days Sales Outstanding, Days Payable Outstanding in days, and Daily Operating Cost in reais. All other metrics are automatically generated by the system.",
+     "question": "What information do I need to enter into the spreadsheet?"
+    },
+    {
+     "answer": "This indicator reveals the exact financial amount tied up in your business's operational flow. It reflects the financial impact generated by the interval between paying suppliers and receiving from customers, considering your daily cost. Visualizing this amount helps review inventory, purchasing, and collection policies to free up cash.",
+     "question": "What does the calculation of cash trapped in operations indicate?"
+    },
+    {
+     "answer": "The tool is recommended for SME partners, directors, financial managers, treasury analysts, and entrepreneurs. The material is designed for anyone looking to identify operational liquidity bottlenecks and simulate scenarios to support commercial negotiations.",
+     "question": "Who is the simulator recommended for?"
+    }
+   ],
+   "title": "Cash Cycle and Working Capital Simulator",
+   "tagline": "Calculate your cash conversion cycle and discover how much working capital is tied up in your company's operations based on average terms.",
+   "coverAlt": "Cover: Cash Cycle Simulator",
+   "coverUrl": "/media/demo/material-images/covers/simulador-ciclo-caixa-capital-giro-2a095be3.webp",
+   "headline": "Find out how much cash is trapped in your operations and optimize your cash cycle",
+   "metaTitle": "Free Cash Cycle Simulator Spreadsheet",
+   "descriptionMd": "Controlling operational payment and collection timelines is essential to prevent liquidity shortages. The **cash cycle simulator** is a practical tool designed to calculate the time your company takes between paying suppliers and collecting from customers, revealing the direct impact on working capital.\n\nThe automated spreadsheet evaluates your business's average turnover periods and visually demonstrates whether operations are running at healthy or risky levels for treasury.\n\n## What you will find\n\n- **Targeted input fields**: an intuitive section to enter **Days Sales of Inventory (DSI)**, **Days Sales Outstanding (DSO)**, and **Days Payable Outstanding (DPO)** in days, alongside the **daily operating cost** in reais.\n- **Cash Conversion Cycle (CCC)**: automated calculation of the exact operational interval, with color-coded alerts (green, yellow, or red) to indicate the financial health of the metric.\n- **Cash trapped in operations**: calculation of the total financial amount tied up in your company's operational flow.\n\n## Who it is for\n\n- SME partners and directors who need to identify financial bottlenecks in inventory and credit sales.\n- Financial managers and treasury analysts seeking to simulate working capital scenarios.\n- Entrepreneurs who want to negotiate better payment or collection terms based on data.\n\n## How to use the spreadsheet\n\n1. Download and create a copy on your computer or Google Drive.\n2. In the simulator tab, fill in only the fields highlighted in light yellow with your company's average terms and daily costs.\n3. Review the cycle status generated by the color alerts and see how much capital can be freed up through adjustments to inventory, purchasing, and collection policies.",
+   "metaDescription": "Download the free cash cycle simulator and discover how much working capital is trapped in your company's operations based on your average terms."
+  },
+  "created_at": "2026-10-16T15:15:49.719+00:00",
+  "updated_at": "2026-10-16T15:15:49.719+00:00"
+ }
+]

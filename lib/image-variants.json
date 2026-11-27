@@ -1,0 +1,151 @@
+{
+  "/media/brand/logo-vispe-branco.png": [
+    480,
+    2204
+  ],
+  "/media/brand/logo-vispe-preto.png": [
+    480,
+    2204
+  ],
+  "/media/brand/simbolo-vispe-branco.png": [
+    96,
+    326
+  ],
+  "/media/brand/simbolo-vispe-preto.png": [
+    96,
+    326
+  ],
+  "/media/ceo/ceo-profile.webp": [
+    160,
+    320,
+    480
+  ],
+  "/media/clients/aonet.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/cyber.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/flyfibra.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/glpnet.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/jr-net.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/navegmais.webp": [
+    480,
+    640
+  ],
+  "/media/clients/tr-dream.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/clients/virtex.webp": [
+    160,
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/ouro-hover-left-us.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/ouro-hover-left.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/ouro-hover-right-us.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/ouro-hover-right.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/padrao-left-us.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/padrao-left.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/padrao-right-us.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/padrao-right.webp": [
+    480,
+    640,
+    1000
+  ],
+  "/media/hero/tela-mac-3.webp": [
+    1000,
+    1600,
+    2000,
+    2600
+  ],
+  "/media/hero/tela-mac-us.webp": [
+    1000,
+    1600,
+    2000,
+    2600
+  ],
+  "/media/video/cfo-as-a-service-en-frame.webp": [
+    640,
+    1104,
+    1280
+  ],
+  "/media/video/cfo-as-a-service-frame.webp": [
+    640,
+    1104,
+    1280
+  ],
+  "/media/video/cfo-as-a-service-pt-frame.webp": [
+    640,
+    1104,
+    1280
+  ],
+  "/media/video/vispe-overview-en-frame.webp": [
+    640,
+    1104,
+    1280
+  ],
+  "/media/video/vispe-overview-frame.webp": [
+    640,
+    1104,
+    1280
+  ],
+  "/media/video/vispe-overview-pt-frame.webp": [
+    640,
+    1104,
+    1280
+  ]
+}
